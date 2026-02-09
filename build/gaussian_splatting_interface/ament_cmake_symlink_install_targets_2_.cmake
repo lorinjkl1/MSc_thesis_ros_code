@@ -1,0 +1,1 @@
+ament_cmake_symlink_install_targets("TARGET_FILES" "/home/lorin/ws_ros/build/gaussian_splatting_interface/rosidl_generator_py/gaussian_splatting_interface/gaussian_splatting_interface_s__rosidl_typesupport_c.so" "TARGETS" "gaussian_splatting_interface_s__rosidl_typesupport_c" "DESTINATION" "lib/python3.12/site-packages/gaussian_splatting_interface")

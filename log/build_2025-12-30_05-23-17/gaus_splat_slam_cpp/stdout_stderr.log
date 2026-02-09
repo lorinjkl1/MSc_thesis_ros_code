@@ -1,0 +1,172 @@
+[ 20%] Built target example_sub
+[ 40%] Built target example_pub
+[ 50%] [32mBuilding CXX object CMakeFiles/debug.dir/src/custom_kalman.cpp.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/pose_estimator.dir/src/custom_kalman.cpp.o[0m
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In member function ‘[01m[Kvoid CustomKalman::[01;32m[Kmap_step[m[K(Eigen::Matrix<double, 7, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:62:70:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   62 | void CustomKalman::map_step(Eigen::Matrix<double, 7, 1> meas, [01;35m[Kdouble timestamp[m[K){
+      |                                                               [01;35m[K~~~~~~~^~~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 16, 1> CustomKalman::[01;32m[Kf[m[K(Eigen::Matrix<double, 16, 1>, Eigen::Matrix<double, 6, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:35:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator*[m[K’ (operand types are ‘[01m[Kdouble[m[K’ and ‘[01m[Kconst Eigen::Quaternion<double>[m[K’)
+   93 |   const auto delta_orient = (([32m[K0.5[m[K [01;31m[K*[m[K [34m[Korient[m[K) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                               [32m[K~~~[m[K [01;31m[K^[m[K [34m[K~~~~~~[m[K
+      |                               [32m[K|[m[K     [34m[K|[m[K
+      |                               [32m[K|[m[K     [34m[Kconst Eigen::Quaternion<double>[m[K
+      |                               [32m[Kdouble[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Geometry:40[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Dense:6[m[K,
+                 from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/custom_kalman.hpp:10[m[K,
+                 from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:2[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/RotationBase.h:76:49:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class OtherDerived> Eigen::RotationBase<Eigen::Quaternion<double>, 3>::RotationMatrixType Eigen::[01;32m[Koperator*[m[K(const EigenBase<Derived>&, const Quaternion<double>&)[m[K’
+   76 |     EIGEN_DEVICE_FUNC inline RotationMatrixType [01;36m[Koperator[m[K*(const EigenBase<OtherDerived>& l, const Derived& r)
+      |                                                 [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/RotationBase.h:76:49:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:37:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::EigenBase<Derived>[m[K’ and ‘[01m[Kdouble[m[K’
+   93 |   const auto delta_orient = ((0.5 * [01;36m[Korient[m[K) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                                     [01;36m[K^~~~~~[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Core:326[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Core/PermutationMatrix.h:515:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MatrixDerived, class PermutationDerived> const Eigen::Product<MatrixDerived, PermutationDerived, 2> Eigen::[01;32m[Koperator*[m[K(const MatrixBase<Derived>&, const PermutationBase<PermutationDerived>&)[m[K’
+  515 | [01;36m[Koperator[m[K*(const MatrixBase<MatrixDerived> &matrix,
+      | [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Core/PermutationMatrix.h:515:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:37:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::MatrixBase<Derived>[m[K’ and ‘[01m[Kdouble[m[K’
+   93 |   const auto delta_orient = ((0.5 * [01;36m[Korient[m[K) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                                     [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Core/PermutationMatrix.h:527:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class PermutationDerived, class MatrixDerived> const Eigen::Product<MatrixDerived, PermutationDerived, 2> Eigen::[01;32m[Koperator*[m[K(const PermutationBase<PermutationDerived>&, const MatrixBase<U>&)[m[K’
+  527 | [01;36m[Koperator[m[K*(const PermutationBase<PermutationDerived> &permutation,
+      | [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Core/PermutationMatrix.h:527:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:37:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::PermutationBase<PermutationDerived>[m[K’ and ‘[01m[Kdouble[m[K’
+   93 |   const auto delta_orient = ((0.5 * [01;36m[Korient[m[K) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                                     [01;36m[K^~~~~~[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Core:327[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Core/Transpositions.h:313:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MatrixDerived, class TranspositionsDerived> const Eigen::Product<MatrixDerived, PermutationDerived, 2> Eigen::[01;32m[Koperator*[m[K(const MatrixBase<Derived>&, const TranspositionsBase<TranspositionsDerived>&)[m[K’
+  313 | [01;36m[Koperator[m[K*(const MatrixBase<MatrixDerived> &matrix,
+      | [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Core/Transpositions.h:313:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:37:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::MatrixBase<Derived>[m[K’ and ‘[01m[Kdouble[m[K’
+   93 |   const auto delta_orient = ((0.5 * [01;36m[Korient[m[K) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                                     [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Core/Transpositions.h:325:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class TranspositionsDerived, class MatrixDerived> const Eigen::Product<MatrixDerived, PermutationDerived, 2> Eigen::[01;32m[Koperator*[m[K(const TranspositionsBase<TranspositionsDerived>&, const MatrixBase<U>&)[m[K’
+  325 | [01;36m[Koperator[m[K*(const TranspositionsBase<TranspositionsDerived> &transpositions,
+      | [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Core/Transpositions.h:325:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:37:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::TranspositionsBase<TranspositionsDerived>[m[K’ and ‘[01m[Kdouble[m[K’
+   93 |   const auto delta_orient = ((0.5 * [01;36m[Korient[m[K) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                                     [01;36m[K^~~~~~[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Householder:24[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/QR:15[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Dense:4[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Householder/HouseholderSequence.h:513:99:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class OtherDerived, class VectorsType, class CoeffsType, int Side> typename Eigen::internal::matrix_type_times_scalar_type<typename VectorsType::Scalar, OtherDerived>::Type Eigen::[01;32m[Koperator*[m[K(const MatrixBase<Derived>&, const HouseholderSequence<VectorsType, CoeffsType, Side>&)[m[K’
+  513 | typename internal::matrix_type_times_scalar_type<typename VectorsType::Scalar,OtherDerived>::Type [01;36m[Koperator[m[K*(const MatrixBase<OtherDerived>& other, const HouseholderSequence<VectorsType,CoeffsType,Side>& h)
+      |                                                                                                   [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Householder/HouseholderSequence.h:513:99:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:37:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::MatrixBase<Derived>[m[K’ and ‘[01m[Kdouble[m[K’
+   93 |   const auto delta_orient = ((0.5 * [01;36m[Korient[m[K) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                                     [01;36m[K^~~~~~[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Geometry:46[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Scaling.h:135:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class Derived, class Scalar> Eigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<typename Eigen::internal::traits<T>::Scalar, Scalar>, const Derived, const typename Eigen::internal::plain_constant_type<Expr, Scalar>::type> Eigen::[01;32m[Koperator*[m[K(const MatrixBase<Derived>&, const UniformScaling<Scalar>&)[m[K’
+  135 | [01;36m[Koperator[m[K*(const MatrixBase<Derived>& matrix, const UniformScaling<Scalar>& s)
+      | [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Scaling.h:135:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:37:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::MatrixBase<Derived>[m[K’ and ‘[01m[Kdouble[m[K’
+   93 |   const auto delta_orient = ((0.5 * [01;36m[Korient[m[K) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                                     [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/RotationBase.h:80:66:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KEigen::Transform<double, 3, 2> Eigen::[01;32m[Koperator*[m[K(const DiagonalMatrix<double, 3>&, const Quaternion<double>&)[m[K’
+   80 |     EIGEN_DEVICE_FUNC friend inline Transform<Scalar,Dim,Affine> [01;36m[Koperator[m[K*(const DiagonalMatrix<Scalar,Dim>& l, const Derived& r)
+      |                                                                  [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/RotationBase.h:80:110:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kdouble[m[K’ to ‘[01m[Kconst Eigen::DiagonalMatrix<double, 3>&[m[K’
+   80 |     EIGEN_DEVICE_FUNC friend inline Transform<Scalar,Dim,Affine> operator*([01;36m[Kconst DiagonalMatrix<Scalar,Dim>& l[m[K, const Derived& r)
+      |                                                                            [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In member function ‘[01m[Kvoid CustomKalman::[01;32m[Kmap_step[m[K(Eigen::Matrix<double, 7, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:62:70:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   62 | void CustomKalman::map_step(Eigen::Matrix<double, 7, 1> meas, [01;35m[Kdouble timestamp[m[K){
+      |                                                               [01;35m[K~~~~~~~^~~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 16, 1> CustomKalman::[01;32m[Kf[m[K(Eigen::Matrix<double, 16, 1>, Eigen::Matrix<double, 6, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:35:[m[K [01;31m[Kerror: [m[Kno match for ‘[01m[Koperator*[m[K’ (operand types are ‘[01m[Kdouble[m[K’ and ‘[01m[Kconst Eigen::Quaternion<double>[m[K’)
+   93 |   const auto delta_orient = (([32m[K0.5[m[K [01;31m[K*[m[K [34m[Korient[m[K) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                               [32m[K~~~[m[K [01;31m[K^[m[K [34m[K~~~~~~[m[K
+      |                               [32m[K|[m[K     [34m[K|[m[K
+      |                               [32m[K|[m[K     [34m[Kconst Eigen::Quaternion<double>[m[K
+      |                               [32m[Kdouble[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Geometry:40[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Dense:6[m[K,
+                 from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/custom_kalman.hpp:10[m[K,
+                 from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:2[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/RotationBase.h:76:49:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class OtherDerived> Eigen::RotationBase<Eigen::Quaternion<double>, 3>::RotationMatrixType Eigen::[01;32m[Koperator*[m[K(const EigenBase<Derived>&, const Quaternion<double>&)[m[K’
+   76 |     EIGEN_DEVICE_FUNC inline RotationMatrixType [01;36m[Koperator[m[K*(const EigenBase<OtherDerived>& l, const Derived& r)
+      |                                                 [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/RotationBase.h:76:49:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:37:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::EigenBase<Derived>[m[K’ and ‘[01m[Kdouble[m[K’
+   93 |   const auto delta_orient = ((0.5 * [01;36m[Korient[m[K) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                                     [01;36m[K^~~~~~[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Core:326[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Dense:1[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Core/PermutationMatrix.h:515:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MatrixDerived, class PermutationDerived> const Eigen::Product<MatrixDerived, PermutationDerived, 2> Eigen::[01;32m[Koperator*[m[K(const MatrixBase<Derived>&, const PermutationBase<PermutationDerived>&)[m[K’
+  515 | [01;36m[Koperator[m[K*(const MatrixBase<MatrixDerived> &matrix,
+      | [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Core/PermutationMatrix.h:515:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:37:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::MatrixBase<Derived>[m[K’ and ‘[01m[Kdouble[m[K’
+   93 |   const auto delta_orient = ((0.5 * [01;36m[Korient[m[K) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                                     [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Core/PermutationMatrix.h:527:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class PermutationDerived, class MatrixDerived> const Eigen::Product<MatrixDerived, PermutationDerived, 2> Eigen::[01;32m[Koperator*[m[K(const PermutationBase<PermutationDerived>&, const MatrixBase<U>&)[m[K’
+  527 | [01;36m[Koperator[m[K*(const PermutationBase<PermutationDerived> &permutation,
+      | [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Core/PermutationMatrix.h:527:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:37:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::PermutationBase<PermutationDerived>[m[K’ and ‘[01m[Kdouble[m[K’
+   93 |   const auto delta_orient = ((0.5 * [01;36m[Korient[m[K) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                                     [01;36m[K^~~~~~[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Core:327[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Core/Transpositions.h:313:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class MatrixDerived, class TranspositionsDerived> const Eigen::Product<MatrixDerived, PermutationDerived, 2> Eigen::[01;32m[Koperator*[m[K(const MatrixBase<Derived>&, const TranspositionsBase<TranspositionsDerived>&)[m[K’
+  313 | [01;36m[Koperator[m[K*(const MatrixBase<MatrixDerived> &matrix,
+      | [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Core/Transpositions.h:313:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:37:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::MatrixBase<Derived>[m[K’ and ‘[01m[Kdouble[m[K’
+   93 |   const auto delta_orient = ((0.5 * [01;36m[Korient[m[K) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                                     [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Core/Transpositions.h:325:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class TranspositionsDerived, class MatrixDerived> const Eigen::Product<MatrixDerived, PermutationDerived, 2> Eigen::[01;32m[Koperator*[m[K(const TranspositionsBase<TranspositionsDerived>&, const MatrixBase<U>&)[m[K’
+  325 | [01;36m[Koperator[m[K*(const TranspositionsBase<TranspositionsDerived> &transpositions,
+      | [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Core/Transpositions.h:325:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:37:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::TranspositionsBase<TranspositionsDerived>[m[K’ and ‘[01m[Kdouble[m[K’
+   93 |   const auto delta_orient = ((0.5 * [01;36m[Korient[m[K) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                                     [01;36m[K^~~~~~[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Householder:24[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/QR:15[m[K,
+                 from [01m[K/usr/include/eigen3/Eigen/Dense:4[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Householder/HouseholderSequence.h:513:99:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class OtherDerived, class VectorsType, class CoeffsType, int Side> typename Eigen::internal::matrix_type_times_scalar_type<typename VectorsType::Scalar, OtherDerived>::Type Eigen::[01;32m[Koperator*[m[K(const MatrixBase<Derived>&, const HouseholderSequence<VectorsType, CoeffsType, Side>&)[m[K’
+  513 | typename internal::matrix_type_times_scalar_type<typename VectorsType::Scalar,OtherDerived>::Type [01;36m[Koperator[m[K*(const MatrixBase<OtherDerived>& other, const HouseholderSequence<VectorsType,CoeffsType,Side>& h)
+      |                                                                                                   [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Householder/HouseholderSequence.h:513:99:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:37:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::MatrixBase<Derived>[m[K’ and ‘[01m[Kdouble[m[K’
+   93 |   const auto delta_orient = ((0.5 * [01;36m[Korient[m[K) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                                     [01;36m[K^~~~~~[m[K
+In file included from [01m[K/usr/include/eigen3/Eigen/Geometry:46[m[K:
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Scaling.h:135:1:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[Ktemplate<class Derived, class Scalar> Eigen::CwiseBinaryOp<Eigen::internal::scalar_product_op<typename Eigen::internal::traits<T>::Scalar, Scalar>, const Derived, const typename Eigen::internal::plain_constant_type<Expr, Scalar>::type> Eigen::[01;32m[Koperator*[m[K(const MatrixBase<Derived>&, const UniformScaling<Scalar>&)[m[K’
+  135 | [01;36m[Koperator[m[K*(const MatrixBase<Derived>& matrix, const UniformScaling<Scalar>& s)
+      | [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/Scaling.h:135:1:[m[K [01;36m[Knote: [m[K  template argument deduction/substitution failed:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:37:[m[K [01;36m[Knote: [m[K  mismatched types ‘[01m[Kconst Eigen::MatrixBase<Derived>[m[K’ and ‘[01m[Kdouble[m[K’
+   93 |   const auto delta_orient = ((0.5 * [01;36m[Korient[m[K) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                                     [01;36m[K^~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/RotationBase.h:80:66:[m[K [01;36m[Knote: [m[Kcandidate: ‘[01m[KEigen::Transform<double, 3, 2> Eigen::[01;32m[Koperator*[m[K(const DiagonalMatrix<double, 3>&, const Quaternion<double>&)[m[K’
+   80 |     EIGEN_DEVICE_FUNC friend inline Transform<Scalar,Dim,Affine> [01;36m[Koperator[m[K*(const DiagonalMatrix<Scalar,Dim>& l, const Derived& r)
+      |                                                                  [01;36m[K^~~~~~~~[m[K
+[01m[K/usr/include/eigen3/Eigen/src/Geometry/RotationBase.h:80:110:[m[K [01;36m[Knote: [m[K  no known conversion for argument 1 from ‘[01m[Kdouble[m[K’ to ‘[01m[Kconst Eigen::DiagonalMatrix<double, 3>&[m[K’
+   80 |     EIGEN_DEVICE_FUNC friend inline Transform<Scalar,Dim,Affine> operator*([01;36m[Kconst DiagonalMatrix<Scalar,Dim>& l[m[K, const Derived& r)
+      |                                                                            [01;36m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 16, 16> CustomKalman::[01;32m[Kf_diff[m[K(Eigen::Matrix<double, 16, 1>, Eigen::Matrix<double, 6, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:241:3:[m[K [01;31m[Kerror: [m[K‘[01m[KQ_right[m[K’ was not declared in this scope
+  241 |   [01;31m[KQ_right[m[K << dq.w(), -dq.x(), -dq.y(), -dq.z(),
+      |   [01;31m[K^~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 16, 16> CustomKalman::[01;32m[Kf_diff[m[K(Eigen::Matrix<double, 16, 1>, Eigen::Matrix<double, 6, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:241:3:[m[K [01;31m[Kerror: [m[K‘[01m[KQ_right[m[K’ was not declared in this scope
+  241 |   [01;31m[KQ_right[m[K << dq.w(), -dq.x(), -dq.y(), -dq.z(),
+      |   [01;31m[K^~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pose_estimator.dir/build.make:90: CMakeFiles/pose_estimator.dir/src/custom_kalman.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/pose_estimator.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/debug.dir/build.make:90: CMakeFiles/debug.dir/src/custom_kalman.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:169: CMakeFiles/debug.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

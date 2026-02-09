@@ -1,0 +1,22 @@
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In member function ‘[01m[Kvoid CustomKalman::[01;32m[Kmap_step[m[K(Eigen::Matrix<double, 7, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:62:70:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   62 | void CustomKalman::map_step(Eigen::Matrix<double, 7, 1> meas, [01;35m[Kdouble timestamp[m[K){
+      |                                                               [01;35m[K~~~~~~~^~~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In member function ‘[01m[Kvoid CustomKalman::[01;32m[Kmap_step[m[K(Eigen::Matrix<double, 7, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:62:70:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   62 | void CustomKalman::map_step(Eigen::Matrix<double, 7, 1> meas, [01;35m[Kdouble timestamp[m[K){
+      |                                                               [01;35m[K~~~~~~~^~~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 16, 1> CustomKalman::[01;32m[Kf[m[K(Eigen::Matrix<double, 16, 1>, Eigen::Matrix<double, 6, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:62:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst class Eigen::Quaternion<double>[m[K’ has no member named ‘[01m[KcoeffsScalarFirst[m[K’
+   93 |   const auto delta_orient = (Eigen::Quaterniond(0.5 * orient.[01;31m[KcoeffsScalarFirst[m[K()) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                                                              [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 16, 1> CustomKalman::[01;32m[Kf[m[K(Eigen::Matrix<double, 16, 1>, Eigen::Matrix<double, 6, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:93:62:[m[K [01;31m[Kerror: [m[K‘[01m[Kconst class Eigen::Quaternion<double>[m[K’ has no member named ‘[01m[KcoeffsScalarFirst[m[K’
+   93 |   const auto delta_orient = (Eigen::Quaterniond(0.5 * orient.[01;31m[KcoeffsScalarFirst[m[K()) * Eigen::Quaterniond(0.0,gyro_unbiased(0),gyro_unbiased(1),gyro_unbiased(2)))*delta_time;
+      |                                                              [01;31m[K^~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pose_estimator.dir/build.make:90: CMakeFiles/pose_estimator.dir/src/custom_kalman.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/pose_estimator.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/debug.dir/build.make:90: CMakeFiles/debug.dir/src/custom_kalman.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:169: CMakeFiles/debug.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

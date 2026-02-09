@@ -1,0 +1,117 @@
+[  2%] Built target gaussian_splatting_interface__rosidl_generator_type_description
+[  2%] Built target ament_cmake_python_symlink_gaussian_splatting_interface
+[  5%] Built target gaussian_splatting_interface__cpp
+[ 20%] Built target gaussian_splatting_interface__rosidl_generator_c
+[ 29%] Built target gaussian_splatting_interface__rosidl_typesupport_c
+[ 38%] Built target gaussian_splatting_interface__rosidl_typesupport_introspection_cpp
+[ 47%] Built target gaussian_splatting_interface__rosidl_typesupport_cpp
+[ 55%] Built target gaussian_splatting_interface__rosidl_typesupport_fastrtps_c
+[ 64%] Built target gaussian_splatting_interface__rosidl_typesupport_introspection_c
+[ 73%] Built target gaussian_splatting_interface__rosidl_typesupport_fastrtps_cpp
+[ 73%] Built target gaussian_splatting_interface
+[ 76%] Built target gaussian_splatting_interface__py
+[ 82%] Built target gaussian_splatting_interface__rosidl_generator_py
+[100%] Built target gaussian_splatting_interface_s__rosidl_typesupport_introspection_c
+[100%] Built target gaussian_splatting_interface_s__rosidl_typesupport_c
+[100%] Built target gaussian_splatting_interface_s__rosidl_typesupport_fastrtps_c
+running egg_info
+writing gaussian_splatting_interface.egg-info/PKG-INFO
+writing dependency_links to gaussian_splatting_interface.egg-info/dependency_links.txt
+writing top-level names to gaussian_splatting_interface.egg-info/top_level.txt
+reading manifest file 'gaussian_splatting_interface.egg-info/SOURCES.txt'
+writing manifest file 'gaussian_splatting_interface.egg-info/SOURCES.txt'
+[100%] Built target ament_cmake_python_build_gaussian_splatting_interface_egg
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/ament_index/resource_index/rosidl_interfaces/gaussian_splatting_interface
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/msg/SynchedData.json
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/detail/synched_data__functions.h
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/detail/synched_data__struct.h
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/detail/synched_data__type_support.h
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/rosidl_generator_c__visibility_control.h
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/synched_data.h
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/environment/library_path.sh
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/environment/library_path.dsv
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/detail/synched_data__rosidl_typesupport_fastrtps_c.h
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/rosidl_typesupport_fastrtps_c__visibility_control.h
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/detail/synched_data__builder.hpp
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/detail/synched_data__struct.hpp
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/detail/synched_data__traits.hpp
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/detail/synched_data__type_support.hpp
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/rosidl_generator_cpp__visibility_control.hpp
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/synched_data.hpp
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/detail/synched_data__rosidl_typesupport_fastrtps_cpp.hpp
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/rosidl_typesupport_fastrtps_cpp__visibility_control.h
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/detail/synched_data__rosidl_typesupport_introspection_c.h
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/rosidl_typesupport_introspection_c__visibility_control.h
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/include/gaussian_splatting_interface/gaussian_splatting_interface/msg/detail/synched_data__rosidl_typesupport_introspection_cpp.hpp
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/environment/pythonpath.sh
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/environment/pythonpath.dsv
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface-0.0.0-py3.12.egg-info/PKG-INFO
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface-0.0.0-py3.12.egg-info/SOURCES.txt
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface-0.0.0-py3.12.egg-info/dependency_links.txt
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface-0.0.0-py3.12.egg-info/top_level.txt
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface/__init__.py
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface/_gaussian_splatting_interface_s.ep.rosidl_typesupport_c.c
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface/_gaussian_splatting_interface_s.ep.rosidl_typesupport_fastrtps_c.c
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface/_gaussian_splatting_interface_s.ep.rosidl_typesupport_introspection_c.c
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface/gaussian_splatting_interface_s__rosidl_typesupport_c.so
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface/gaussian_splatting_interface_s__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface/gaussian_splatting_interface_s__rosidl_typesupport_introspection_c.so
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface/msg/__init__.py
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface/msg/_synched_data.py
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface/msg/_synched_data_s.c
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface/gaussian_splatting_interface_s__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface/gaussian_splatting_interface_s__rosidl_typesupport_introspection_c.so
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface/gaussian_splatting_interface_s__rosidl_typesupport_c.so
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/msg/SynchedData.idl
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/msg/SynchedData.msg
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/ament_index/resource_index/package_run_dependencies/gaussian_splatting_interface
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/ament_index/resource_index/parent_prefix_path/gaussian_splatting_interface
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/environment/path.sh
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/environment/path.dsv
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/local_setup.bash
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/local_setup.sh
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/local_setup.zsh
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/local_setup.dsv
+-- Symlinking: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/package.dsv
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/ament_index/resource_index/packages/gaussian_splatting_interface
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/rosidl_cmake-extras.cmake
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/ament_cmake_export_dependencies-extras.cmake
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/ament_cmake_export_include_directories-extras.cmake
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/ament_cmake_export_libraries-extras.cmake
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/ament_cmake_export_targets-extras.cmake
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/rosidl_cmake_export_typesupport_targets-extras.cmake
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/rosidl_cmake_export_typesupport_libraries-extras.cmake
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/gaussian_splatting_interfaceConfig.cmake
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/gaussian_splatting_interfaceConfig-version.cmake
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/package.xml
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/libgaussian_splatting_interface__rosidl_generator_c.so
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/libgaussian_splatting_interface__rosidl_typesupport_fastrtps_c.so
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/libgaussian_splatting_interface__rosidl_typesupport_fastrtps_cpp.so
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/libgaussian_splatting_interface__rosidl_typesupport_introspection_c.so
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/libgaussian_splatting_interface__rosidl_typesupport_c.so
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/libgaussian_splatting_interface__rosidl_typesupport_introspection_cpp.so
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/libgaussian_splatting_interface__rosidl_typesupport_cpp.so
+Listing '/home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface'...
+Listing '/home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages/gaussian_splatting_interface/msg'...
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/lib/libgaussian_splatting_interface__rosidl_generator_py.so
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/export_gaussian_splatting_interface__rosidl_generator_cExport.cmake
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/export_gaussian_splatting_interface__rosidl_generator_cExport-noconfig.cmake
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/export_gaussian_splatting_interface__rosidl_typesupport_fastrtps_cExport.cmake
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/export_gaussian_splatting_interface__rosidl_typesupport_fastrtps_cExport-noconfig.cmake
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/export_gaussian_splatting_interface__rosidl_generator_cppExport.cmake
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/export_gaussian_splatting_interface__rosidl_typesupport_fastrtps_cppExport.cmake
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/export_gaussian_splatting_interface__rosidl_typesupport_fastrtps_cppExport-noconfig.cmake
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/gaussian_splatting_interface__rosidl_typesupport_introspection_cExport.cmake
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/gaussian_splatting_interface__rosidl_typesupport_introspection_cExport-noconfig.cmake
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/gaussian_splatting_interface__rosidl_typesupport_cExport.cmake
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/gaussian_splatting_interface__rosidl_typesupport_cExport-noconfig.cmake
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/gaussian_splatting_interface__rosidl_typesupport_introspection_cppExport.cmake
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/gaussian_splatting_interface__rosidl_typesupport_introspection_cppExport-noconfig.cmake
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/gaussian_splatting_interface__rosidl_typesupport_cppExport.cmake
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/gaussian_splatting_interface__rosidl_typesupport_cppExport-noconfig.cmake
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/export_gaussian_splatting_interface__rosidl_generator_pyExport.cmake
+-- Up-to-date: /home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/cmake/export_gaussian_splatting_interface__rosidl_generator_pyExport-noconfig.cmake

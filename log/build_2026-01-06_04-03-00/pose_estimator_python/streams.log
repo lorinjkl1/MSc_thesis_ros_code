@@ -1,0 +1,43 @@
+[0.930s] Invoking command in '/home/lorin/ws_ros/build/pose_estimator_python': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lorin/ws_ros/build/pose_estimator_python/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lorin/ws_ros/install/pose_estimator_python/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lorin/ws_ros/build/pose_estimator_python/build --no-deps symlink_data
+[1.179s] Traceback (most recent call last):
+[1.179s]   File "/home/lorin/ws_ros/build/pose_estimator_python/setup.py", line 5, in <module>
+[1.180s]     setup(
+[1.180s]   File "/usr/lib/python3/dist-packages/setuptools/__init__.py", line 107, in setup
+[1.187s]     return distutils.core.setup(**attrs)
+[1.187s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.187s]   File "/usr/lib/python3/dist-packages/setuptools/_distutils/core.py", line 172, in setup
+[1.187s]     ok = dist.parse_command_line()
+[1.187s]          ^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.187s]   File "/usr/lib/python3/dist-packages/setuptools/_distutils/dist.py", line 475, in parse_command_line
+[1.188s]     args = self._parse_command_opts(parser, args)
+[1.188s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.188s]   File "/usr/lib/python3/dist-packages/setuptools/dist.py", line 1133, in _parse_command_opts
+[1.188s]     nargs = _Distribution._parse_command_opts(self, parser, args)
+[1.189s]             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.189s]   File "/usr/lib/python3/dist-packages/setuptools/_distutils/dist.py", line 534, in _parse_command_opts
+[1.189s]     cmd_class = self.get_command_class(command)
+[1.189s]                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.189s]   File "/usr/lib/python3/dist-packages/setuptools/dist.py", line 978, in get_command_class
+[1.189s]     eps = metadata.entry_points(group='distutils.commands', name=command)
+[1.189s]           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.189s]   File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 913, in entry_points
+[1.189s]     return EntryPoints(eps).select(**params)
+[1.189s]            ^^^^^^^^^^^^^^^^
+[1.189s]   File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 911, in <genexpr>
+[1.189s]     dist.entry_points for dist in _unique(distributions())
+[1.189s]     ^^^^^^^^^^^^^^^^^
+[1.189s]   File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 471, in entry_points
+[1.189s]     return EntryPoints._from_text_for(self.read_text('entry_points.txt'), self)
+[1.189s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.189s]   File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 312, in _from_text_for
+[1.189s]     return cls(ep._for(dist) for ep in cls._from_text(text))
+[1.190s]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.190s]   File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 312, in <genexpr>
+[1.190s]     return cls(ep._for(dist) for ep in cls._from_text(text))
+[1.190s]               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[1.190s]   File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 317, in <genexpr>
+[1.190s]     EntryPoint(name=item.value.name, value=item.value.value, group=item.name)
+[1.190s]   File "/usr/lib/python3.12/importlib/metadata/__init__.py", line 196, in __init__
+[1.190s]     def __init__(self, name, value, group):
+[1.190s] 
+[1.190s] KeyboardInterrupt

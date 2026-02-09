@@ -1,0 +1,200 @@
+[0.013s] Invoking command in '/home/lorin/ws_ros/build/gaus_splat_slam_cpp': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/gaussian_splatting_interface:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64 PYTHONPATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib/python3.12/site-packages:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages:/home/lorin/ws_ros/build/pose_estimator_python:/home/lorin/ws_ros/install/pose_estimator_python/lib/python3.12/site-packages:/home/lorin/ws_ros/build/gaussian_splatting_slam:/home/lorin/ws_ros/install/gaussian_splatting_slam/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/lorin/ws_ros/build/gaus_splat_slam_cpp -- -j24 -l24
+[0.061s] [ 20%] Built target example_pub
+[0.061s] [ 40%] Built target example_sub
+[0.063s] [ 50%] [32mBuilding CXX object CMakeFiles/debug.dir/src/custom_kalman.cpp.o[0m
+[0.071s] [ 70%] [32mBuilding CXX object CMakeFiles/pose_estimator.dir/src/custom_kalman.cpp.o[0m
+[0.071s] [ 70%] [32mBuilding CXX object CMakeFiles/pose_estimator.dir/src/pose_estimator.cpp.o[0m
+[1.129s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In member function ‘[01m[Kvoid CustomKalman::[01;32m[Kmap_step[m[K(Eigen::Matrix<double, 7, 1>, double)[m[K’:
+[1.129s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:62:70:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.129s]    62 | void CustomKalman::map_step(Eigen::Matrix<double, 7, 1> meas, [01;35m[Kdouble timestamp[m[K){
+[1.129s]       |                                                               [01;35m[K~~~~~~~^~~~~~~~~[m[K
+[1.137s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In member function ‘[01m[Kvoid CustomKalman::[01;32m[Kmap_step[m[K(Eigen::Matrix<double, 7, 1>, double)[m[K’:
+[1.137s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:62:70:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.137s]    62 | void CustomKalman::map_step(Eigen::Matrix<double, 7, 1> meas, [01;35m[Kdouble timestamp[m[K){
+[1.137s]       |                                                               [01;35m[K~~~~~~~^~~~~~~~~[m[K
+[1.221s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 16, 1> CustomKalman::[01;32m[Kf[m[K(Eigen::Matrix<double, 16, 1>, Eigen::Matrix<double, 6, 1>, double)[m[K’:
+[1.221s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:113:8:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kd_orient[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[1.221s]   113 |   auto [01;35m[Kd_orient[m[K = orient * orient_new.conjugate();
+[1.221s]       |        [01;35m[K^~~~~~~~[m[K
+[1.229s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 16, 1> CustomKalman::[01;32m[Kf[m[K(Eigen::Matrix<double, 16, 1>, Eigen::Matrix<double, 6, 1>, double)[m[K’:
+[1.229s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:113:8:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kd_orient[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+[1.229s]   113 |   auto [01;35m[Kd_orient[m[K = orient * orient_new.conjugate();
+[1.230s]       |        [01;35m[K^~~~~~~~[m[K
+[1.681s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 7, 16> CustomKalman::[01;32m[Kh_map_diff[m[K(Eigen::Matrix<double, 16, 1>)[m[K’:
+[1.682s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:422:84:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kx[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.682s]   422 | Eigen::Matrix<double, 7, 16> CustomKalman::h_map_diff([01;35m[KEigen::Matrix<double, 16, 1> x[m[K){
+[1.682s]       |                                                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[1.694s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 7, 16> CustomKalman::[01;32m[Kh_map_diff[m[K(Eigen::Matrix<double, 16, 1>)[m[K’:
+[1.694s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:422:84:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kx[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+[1.694s]   422 | Eigen::Matrix<double, 7, 16> CustomKalman::h_map_diff([01;35m[KEigen::Matrix<double, 16, 1> x[m[K){
+[1.694s]       |                                                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[1.921s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K At global scope:
+[1.921s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:486:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kfloat3[m[K’ does not name a type; did you mean ‘[01m[Kfloat[m[K’?
+[1.921s]   486 |       [01;31m[Kfloat3[m[K theta;
+[1.921s]       |       [01;31m[K^~~~~~[m[K
+[1.921s]       |       [32m[Kfloat[m[K
+[1.921s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:497:25:[m[K [01;31m[Kerror: [m[K‘[01m[Krs2_vector[m[K’ has not been declared
+[1.922s]   497 |       void process_gyro([01;31m[Krs2_vector[m[K gyro_data, double ts)
+[1.922s]       |                         [01;31m[K^~~~~~~~~~[m[K
+[1.922s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:525:26:[m[K [01;31m[Kerror: [m[K‘[01m[Krs2_vector[m[K’ has not been declared
+[1.922s]   525 |       void process_accel([01;31m[Krs2_vector[m[K accel_data)
+[1.922s]       |                          [01;31m[K^~~~~~~~~~[m[K
+[1.922s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:557:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kfloat3[m[K’ does not name a type; did you mean ‘[01m[Kfloat[m[K’?
+[1.923s]   557 |       [01;31m[Kfloat3[m[K get_theta()
+[1.923s]       |       [01;31m[K^~~~~~[m[K
+[1.923s]       |       [32m[Kfloat[m[K
+[1.925s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In member function ‘[01m[Kvoid rotation_estimator::[01;32m[Kprocess_gyro[m[K(int, double)[m[K’:
+[1.925s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:506:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kfloat3[m[K’ was not declared in this scope; did you mean ‘[01m[Kfloat[m[K’?
+[1.925s]   506 |           [01;31m[Kfloat3[m[K gyro_angle;
+[1.926s]       |           [01;31m[K^~~~~~[m[K
+[1.926s]       |           [32m[Kfloat[m[K
+[1.929s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:509:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kgyro_angle[m[K’ was not declared in this scope
+[1.929s]   509 |           [01;31m[Kgyro_angle[m[K.x = gyro_data.x; // Pitch
+[1.929s]       |           [01;31m[K^~~~~~~~~~[m[K
+[1.929s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:509:36:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kx[m[K’ in ‘[01m[Kgyro_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.929s]   509 |           gyro_angle.x = gyro_data.[01;31m[Kx[m[K; // Pitch
+[1.929s]       |                                    [01;31m[K^[m[K
+[1.930s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:510:36:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Ky[m[K’ in ‘[01m[Kgyro_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.930s]   510 |           gyro_angle.y = gyro_data.[01;31m[Ky[m[K; // Yaw
+[1.930s]       |                                    [01;31m[K^[m[K
+[1.930s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:511:36:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kz[m[K’ in ‘[01m[Kgyro_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.930s]   511 |           gyro_angle.z = gyro_data.[01;31m[Kz[m[K; // Roll
+[1.930s]       |                                    [01;31m[K^[m[K
+[1.930s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K At global scope:
+[1.930s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:486:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kfloat3[m[K’ does not name a type; did you mean ‘[01m[Kfloat[m[K’?
+[1.930s]   486 |       [01;31m[Kfloat3[m[K theta;
+[1.930s]       |       [01;31m[K^~~~~~[m[K
+[1.930s]       |       [32m[Kfloat[m[K
+[1.930s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:497:25:[m[K [01;31m[Kerror: [m[K‘[01m[Krs2_vector[m[K’ has not been declared
+[1.930s]   497 |       void process_gyro([01;31m[Krs2_vector[m[K gyro_data, double ts)
+[1.930s]       |                         [01;31m[K^~~~~~~~~~[m[K
+[1.930s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:525:26:[m[K [01;31m[Kerror: [m[K‘[01m[Krs2_vector[m[K’ has not been declared
+[1.930s]   525 |       void process_accel([01;31m[Krs2_vector[m[K accel_data)
+[1.930s]       |                          [01;31m[K^~~~~~~~~~[m[K
+[1.931s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:557:7:[m[K [01;31m[Kerror: [m[K‘[01m[Kfloat3[m[K’ does not name a type; did you mean ‘[01m[Kfloat[m[K’?
+[1.931s]   557 |       [01;31m[Kfloat3[m[K get_theta()
+[1.931s]       |       [01;31m[K^~~~~~[m[K
+[1.931s]       |       [32m[Kfloat[m[K
+[1.933s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:522:11:[m[K [01;31m[Kerror: [m[K‘[01m[Ktheta[m[K’ was not declared in this scope
+[1.933s]   522 |           [01;31m[Ktheta[m[K.add(-gyro_angle.z, -gyro_angle.y, gyro_angle.x);
+[1.933s]       |           [01;31m[K^~~~~[m[K
+[1.934s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In member function ‘[01m[Kvoid rotation_estimator::[01;32m[Kprocess_gyro[m[K(int, double)[m[K’:
+[1.934s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:506:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kfloat3[m[K’ was not declared in this scope; did you mean ‘[01m[Kfloat[m[K’?
+[1.934s]   506 |           [01;31m[Kfloat3[m[K gyro_angle;
+[1.934s]       |           [01;31m[K^~~~~~[m[K
+[1.934s]       |           [32m[Kfloat[m[K
+[1.936s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In member function ‘[01m[Kvoid rotation_estimator::[01;32m[Kprocess_accel[m[K(int)[m[K’:
+[1.936s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:528:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kfloat3[m[K’ was not declared in this scope; did you mean ‘[01m[Kfloat[m[K’?
+[1.936s]   528 |           [01;31m[Kfloat3[m[K accel_angle;
+[1.936s]       |           [01;31m[K^~~~~~[m[K
+[1.936s]       |           [32m[Kfloat[m[K
+[1.938s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:509:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kgyro_angle[m[K’ was not declared in this scope
+[1.938s]   509 |           [01;31m[Kgyro_angle[m[K.x = gyro_data.x; // Pitch
+[1.938s]       |           [01;31m[K^~~~~~~~~~[m[K
+[1.938s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:509:36:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kx[m[K’ in ‘[01m[Kgyro_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.938s]   509 |           gyro_angle.x = gyro_data.[01;31m[Kx[m[K; // Pitch
+[1.939s]       |                                    [01;31m[K^[m[K
+[1.939s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:510:36:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Ky[m[K’ in ‘[01m[Kgyro_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.939s]   510 |           gyro_angle.y = gyro_data.[01;31m[Ky[m[K; // Yaw
+[1.939s]       |                                    [01;31m[K^[m[K
+[1.939s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:511:36:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kz[m[K’ in ‘[01m[Kgyro_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.939s]   511 |           gyro_angle.z = gyro_data.[01;31m[Kz[m[K; // Roll
+[1.939s]       |                                    [01;31m[K^[m[K
+[1.940s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:531:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kaccel_angle[m[K’ was not declared in this scope
+[1.940s]   531 |           [01;31m[Kaccel_angle[m[K.z = atan2(accel_data.y, accel_data.z);
+[1.940s]       |           [01;31m[K^~~~~~~~~~~[m[K
+[1.940s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:531:44:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Ky[m[K’ in ‘[01m[Kaccel_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.940s]   531 |           accel_angle.z = atan2(accel_data.[01;31m[Ky[m[K, accel_data.z);
+[1.940s]       |                                            [01;31m[K^[m[K
+[1.940s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:531:58:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kz[m[K’ in ‘[01m[Kaccel_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.940s]   531 |           accel_angle.z = atan2(accel_data.y, accel_data.[01;31m[Kz[m[K);
+[1.940s]       |                                                          [01;31m[K^[m[K
+[1.940s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:532:44:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kx[m[K’ in ‘[01m[Kaccel_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.940s]   532 |           accel_angle.x = atan2(accel_data.[01;31m[Kx[m[K, sqrt(accel_data.y * accel_data.y + accel_data.z * accel_data.z));
+[1.940s]       |                                            [01;31m[K^[m[K
+[1.940s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:532:63:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Ky[m[K’ in ‘[01m[Kaccel_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.940s]   532 |           accel_angle.x = atan2(accel_data.x, sqrt(accel_data.[01;31m[Ky[m[K * accel_data.y + accel_data.z * accel_data.z));
+[1.940s]       |                                                               [01;31m[K^[m[K
+[1.940s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:532:78:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Ky[m[K’ in ‘[01m[Kaccel_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.940s]   532 |           accel_angle.x = atan2(accel_data.x, sqrt(accel_data.y * accel_data.[01;31m[Ky[m[K + accel_data.z * accel_data.z));
+[1.940s]       |                                                                              [01;31m[K^[m[K
+[1.940s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:532:93:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kz[m[K’ in ‘[01m[Kaccel_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.941s]   532 |           accel_angle.x = atan2(accel_data.x, sqrt(accel_data.y * accel_data.y + accel_data.[01;31m[Kz[m[K * accel_data.z));
+[1.941s]       |                                                                                             [01;31m[K^[m[K
+[1.941s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:532:108:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kz[m[K’ in ‘[01m[Kaccel_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.941s]   532 |           accel_angle.x = atan2(accel_data.x, sqrt(accel_data.y * accel_data.y + accel_data.z * accel_data.[01;31m[Kz[m[K));
+[1.941s]       |                                                                                                            [01;31m[K^[m[K
+[1.942s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:522:11:[m[K [01;31m[Kerror: [m[K‘[01m[Ktheta[m[K’ was not declared in this scope
+[1.942s]   522 |           [01;31m[Ktheta[m[K.add(-gyro_angle.z, -gyro_angle.y, gyro_angle.x);
+[1.942s]       |           [01;31m[K^~~~~[m[K
+[1.943s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:539:15:[m[K [01;31m[Kerror: [m[K‘[01m[Ktheta[m[K’ was not declared in this scope
+[1.943s]   539 |               [01;31m[Ktheta[m[K = accel_angle;
+[1.943s]       |               [01;31m[K^~~~~[m[K
+[1.945s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In member function ‘[01m[Kvoid rotation_estimator::[01;32m[Kprocess_accel[m[K(int)[m[K’:
+[1.945s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:528:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kfloat3[m[K’ was not declared in this scope; did you mean ‘[01m[Kfloat[m[K’?
+[1.945s]   528 |           [01;31m[Kfloat3[m[K accel_angle;
+[1.945s]       |           [01;31m[K^~~~~~[m[K
+[1.945s]       |           [32m[Kfloat[m[K
+[1.946s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:541:25:[m[K [01;31m[Kerror: [m[K‘[01m[KPI_FL[m[K’ was not declared in this scope
+[1.946s]   541 |               theta.y = [01;31m[KPI_FL[m[K;
+[1.946s]       |                         [01;31m[K^~~~~[m[K
+[1.949s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:531:11:[m[K [01;31m[Kerror: [m[K‘[01m[Kaccel_angle[m[K’ was not declared in this scope
+[1.949s]   531 |           [01;31m[Kaccel_angle[m[K.z = atan2(accel_data.y, accel_data.z);
+[1.949s]       |           [01;31m[K^~~~~~~~~~~[m[K
+[1.949s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:531:44:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Ky[m[K’ in ‘[01m[Kaccel_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.949s]   531 |           accel_angle.z = atan2(accel_data.[01;31m[Ky[m[K, accel_data.z);
+[1.949s]       |                                            [01;31m[K^[m[K
+[1.949s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:531:58:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kz[m[K’ in ‘[01m[Kaccel_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.949s]   531 |           accel_angle.z = atan2(accel_data.y, accel_data.[01;31m[Kz[m[K);
+[1.949s]       |                                                          [01;31m[K^[m[K
+[1.949s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:532:44:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kx[m[K’ in ‘[01m[Kaccel_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.949s]   532 |           accel_angle.x = atan2(accel_data.[01;31m[Kx[m[K, sqrt(accel_data.y * accel_data.y + accel_data.z * accel_data.z));
+[1.949s]       |                                            [01;31m[K^[m[K
+[1.949s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:532:63:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Ky[m[K’ in ‘[01m[Kaccel_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.949s]   532 |           accel_angle.x = atan2(accel_data.x, sqrt(accel_data.[01;31m[Ky[m[K * accel_data.y + accel_data.z * accel_data.z));
+[1.949s]       |                                                               [01;31m[K^[m[K
+[1.950s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:532:78:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Ky[m[K’ in ‘[01m[Kaccel_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.950s]   532 |           accel_angle.x = atan2(accel_data.x, sqrt(accel_data.y * accel_data.[01;31m[Ky[m[K + accel_data.z * accel_data.z));
+[1.950s]       |                                                                              [01;31m[K^[m[K
+[1.950s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:532:93:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kz[m[K’ in ‘[01m[Kaccel_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.950s]   532 |           accel_angle.x = atan2(accel_data.x, sqrt(accel_data.y * accel_data.y + accel_data.[01;31m[Kz[m[K * accel_data.z));
+[1.950s]       |                                                                                             [01;31m[K^[m[K
+[1.950s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:532:108:[m[K [01;31m[Kerror: [m[Krequest for member ‘[01m[Kz[m[K’ in ‘[01m[Kaccel_data[m[K’, which is of non-class type ‘[01m[Kint[m[K’
+[1.950s]   532 |           accel_angle.x = atan2(accel_data.x, sqrt(accel_data.y * accel_data.y + accel_data.z * accel_data.[01;31m[Kz[m[K));
+[1.950s]       |                                                                                                            [01;31m[K^[m[K
+[1.950s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:551:15:[m[K [01;31m[Kerror: [m[K‘[01m[Ktheta[m[K’ was not declared in this scope
+[1.950s]   551 |               [01;31m[Ktheta[m[K.x = theta.x * alpha + accel_angle.x * (1 - alpha);
+[1.950s]       |               [01;31m[K^~~~~[m[K
+[1.952s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:539:15:[m[K [01;31m[Kerror: [m[K‘[01m[Ktheta[m[K’ was not declared in this scope
+[1.952s]   539 |               [01;31m[Ktheta[m[K = accel_angle;
+[1.952s]       |               [01;31m[K^~~~~[m[K
+[1.955s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:541:25:[m[K [01;31m[Kerror: [m[K‘[01m[KPI_FL[m[K’ was not declared in this scope
+[1.955s]   541 |               theta.y = [01;31m[KPI_FL[m[K;
+[1.955s]       |                         [01;31m[K^~~~~[m[K
+[1.958s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:551:15:[m[K [01;31m[Kerror: [m[K‘[01m[Ktheta[m[K’ was not declared in this scope
+[1.958s]   551 |               [01;31m[Ktheta[m[K.x = theta.x * alpha + accel_angle.x * (1 - alpha);
+[1.958s]       |               [01;31m[K^~~~~[m[K
+[3.966s] In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+[3.966s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+[3.967s]                  from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+[3.967s]                  from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/pose_estimator.hpp:24[m[K,
+[3.967s]                  from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:2[m[K:
+[3.967s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:[m[K In member function ‘[01m[Kvoid PoseEstimatorNode::[01;32m[Kpreprocess_depth[m[K(cv::Mat*)[m[K’:
+[3.967s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:353:35:[m[K [01;35m[Kwarning: [m[Kformat ‘[01m[K%d[m[K’ expects argument of type ‘[01m[Kint[m[K’, but argument 5 has type ‘[01m[Kcv::MatSize[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+[3.967s]   353 |   RCLCPP_WARN(this->get_logger(), [01;35m[K"DEPTH DEBUG size: %d \n"[m[K,[32m[Kdepth->size[m[K);
+[3.968s]       |                                   [01;35m[K^~~~~~~~~~~~~~~~~~~~~~~~~[m[K [32m[K~~~~~~~~~~~[m[K
+[3.968s]       |                                                                    [32m[K|[m[K
+[3.968s]       |                                                                    [32m[Kcv::MatSize[m[K
+[3.968s] [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:353:55:[m[K [01;36m[Knote: [m[Kformat string is defined here
+[3.968s]   353 |   RCLCPP_WARN(this->get_logger(), "DEPTH DEBUG size: [01;36m[K%d[m[K \n",depth->size);
+[3.968s]       |                                                      [01;36m[K~^[m[K
+[3.969s]       |                                                       [01;36m[K|[m[K
+[3.969s]       |                                                       [01;36m[Kint[m[K
+[10.129s] gmake[2]: *** [CMakeFiles/debug.dir/build.make:90: CMakeFiles/debug.dir/src/custom_kalman.cpp.o] Error 1
+[10.129s] gmake[1]: *** [CMakeFiles/Makefile2:169: CMakeFiles/debug.dir/all] Error 2
+[10.130s] gmake[1]: *** Waiting for unfinished jobs....
+[10.156s] gmake[2]: *** [CMakeFiles/pose_estimator.dir/build.make:90: CMakeFiles/pose_estimator.dir/src/custom_kalman.cpp.o] Error 1
+[10.156s] gmake[2]: *** Waiting for unfinished jobs....
+[23.849s] gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/pose_estimator.dir/all] Error 2
+[23.849s] gmake: *** [Makefile:146: all] Error 2
+[23.852s] Invoked command in '/home/lorin/ws_ros/build/gaus_splat_slam_cpp' returned '2': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/gaussian_splatting_interface:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64 PYTHONPATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib/python3.12/site-packages:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages:/home/lorin/ws_ros/build/pose_estimator_python:/home/lorin/ws_ros/install/pose_estimator_python/lib/python3.12/site-packages:/home/lorin/ws_ros/build/gaussian_splatting_slam:/home/lorin/ws_ros/install/gaussian_splatting_slam/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/lorin/ws_ros/build/gaus_splat_slam_cpp -- -j24 -l24

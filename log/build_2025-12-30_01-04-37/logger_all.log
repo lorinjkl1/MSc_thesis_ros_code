@@ -1,0 +1,947 @@
+[0.088s] DEBUG:colcon:Command line arguments: ['/usr/bin/colcon', 'build', '--symlink-install']
+[0.088s] DEBUG:colcon:Parsed command line arguments: Namespace(log_base=None, log_level=None, verb_name='build', build_base='build', install_base='install', merge_install=False, symlink_install=True, test_result_base=None, continue_on_error=False, executor='parallel', parallel_workers=24, event_handlers=None, ignore_user_meta=False, metas=['./colcon.meta'], base_paths=['.'], packages_ignore=None, packages_ignore_regex=None, paths=None, packages_up_to=None, packages_up_to_regex=None, packages_above=None, packages_above_and_dependencies=None, packages_above_depth=None, packages_select_by_dep=None, packages_skip_by_dep=None, packages_skip_up_to=None, packages_select_build_failed=False, packages_skip_build_finished=False, packages_select_test_failures=False, packages_skip_test_passed=False, packages_select=None, packages_skip=None, packages_select_regex=None, packages_skip_regex=None, packages_start=None, packages_end=None, allow_overriding=[], cmake_args=None, cmake_target=None, cmake_target_skip_unavailable=False, cmake_clean_cache=False, cmake_clean_first=False, cmake_force_configure=False, ament_cmake_args=None, catkin_cmake_args=None, catkin_skip_building_tests=False, mixin_files=None, mixin=None, verb_parser=<colcon_mixin.mixin.mixin_argument.MixinArgumentDecorator object at 0x71573b59dbb0>, verb_extension=<colcon_core.verb.build.BuildVerb object at 0x71573b523770>, main=<bound method BuildVerb.main of <colcon_core.verb.build.BuildVerb object at 0x71573b523770>>, mixin_verb=('build',))
+[0.119s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) check parameters
+[0.119s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) check parameters
+[0.119s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) check parameters
+[0.119s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) check parameters
+[0.119s] Level 1:colcon.colcon_core.package_discovery:discover_packages(colcon_meta) discover
+[0.119s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) discover
+[0.119s] INFO:colcon.colcon_core.package_discovery:Crawling recursively for packages in '/home/lorin/ws_ros'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ignore', 'ignore_ament_install']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ignore_ament_install'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_pkg']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_pkg'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['colcon_meta']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'colcon_meta'
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['ros']
+[0.119s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'ros'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['cmake', 'python']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'cmake'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python'
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extensions ['python_setup_py']
+[0.139s] Level 1:colcon.colcon_core.package_identification:_identify(.) by extension 'python_setup_py'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extensions ['ignore', 'ignore_ament_install']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(build) by extension 'ignore'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(build) ignored
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extensions ['ignore', 'ignore_ament_install']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(install) by extension 'ignore'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(install) ignored
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extensions ['ignore', 'ignore_ament_install']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(log) by extension 'ignore'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(log) ignored
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags) by extensions ['ignore', 'ignore_ament_install']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags) by extension 'ignore'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags) by extension 'ignore_ament_install'
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags) by extensions ['colcon_pkg']
+[0.140s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags) by extension 'colcon_pkg'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags) by extensions ['colcon_meta']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags) by extension 'colcon_meta'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags) by extensions ['ros']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags) by extension 'ros'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags) by extensions ['cmake', 'python']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags) by extension 'cmake'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags) by extension 'python'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags) by extensions ['python_setup_py']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags) by extension 'python_setup_py'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old) by extensions ['ignore', 'ignore_ament_install']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old) by extension 'ignore'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old) by extension 'ignore_ament_install'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old) by extensions ['colcon_pkg']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old) by extension 'colcon_pkg'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old) by extensions ['colcon_meta']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old) by extension 'colcon_meta'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old) by extensions ['ros']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old) by extension 'ros'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old) by extensions ['cmake', 'python']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old) by extension 'cmake'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old) by extension 'python'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old) by extensions ['python_setup_py']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old) by extension 'python_setup_py'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_drone) by extensions ['ignore', 'ignore_ament_install']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_drone) by extension 'ignore'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_drone) by extension 'ignore_ament_install'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_drone) by extensions ['colcon_pkg']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_drone) by extension 'colcon_pkg'
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_drone) by extensions ['colcon_meta']
+[0.141s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_drone) by extension 'colcon_meta'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_drone) by extensions ['ros']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_drone) by extension 'ros'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_drone) by extensions ['cmake', 'python']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_drone) by extension 'cmake'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_drone) by extension 'python'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_drone) by extensions ['python_setup_py']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_drone) by extension 'python_setup_py'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_test01) by extensions ['ignore', 'ignore_ament_install']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_test01) by extension 'ignore'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_test01) by extension 'ignore_ament_install'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_test01) by extensions ['colcon_pkg']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_test01) by extension 'colcon_pkg'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_test01) by extensions ['colcon_meta']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_test01) by extension 'colcon_meta'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_test01) by extensions ['ros']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_test01) by extension 'ros'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_test01) by extensions ['cmake', 'python']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_test01) by extension 'cmake'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_test01) by extension 'python'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_test01) by extensions ['python_setup_py']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_test01) by extension 'python_setup_py'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_walk) by extensions ['ignore', 'ignore_ament_install']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_walk) by extension 'ignore'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_walk) by extension 'ignore_ament_install'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_walk) by extensions ['colcon_pkg']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_walk) by extension 'colcon_pkg'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_walk) by extensions ['colcon_meta']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_walk) by extension 'colcon_meta'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_walk) by extensions ['ros']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_walk) by extension 'ros'
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_walk) by extensions ['cmake', 'python']
+[0.142s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_walk) by extension 'cmake'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_walk) by extension 'python'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_walk) by extensions ['python_setup_py']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/old/rosbag2_walk) by extension 'python_setup_py'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/rosbag2_my_room) by extensions ['ignore', 'ignore_ament_install']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/rosbag2_my_room) by extension 'ignore'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/rosbag2_my_room) by extension 'ignore_ament_install'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/rosbag2_my_room) by extensions ['colcon_pkg']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/rosbag2_my_room) by extension 'colcon_pkg'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/rosbag2_my_room) by extensions ['colcon_meta']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/rosbag2_my_room) by extension 'colcon_meta'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/rosbag2_my_room) by extensions ['ros']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/rosbag2_my_room) by extension 'ros'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/rosbag2_my_room) by extensions ['cmake', 'python']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/rosbag2_my_room) by extension 'cmake'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/rosbag2_my_room) by extension 'python'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/rosbag2_my_room) by extensions ['python_setup_py']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(rosbags/rosbag2_my_room) by extension 'python_setup_py'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ignore', 'ignore_ament_install']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ignore_ament_install'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_pkg']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_pkg'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['colcon_meta']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'colcon_meta'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['ros']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'ros'
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['cmake', 'python']
+[0.143s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'cmake'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extensions ['python_setup_py']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src) by extension 'python_setup_py'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaus_splat_slam_cpp) by extensions ['ignore', 'ignore_ament_install']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaus_splat_slam_cpp) by extension 'ignore'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaus_splat_slam_cpp) by extension 'ignore_ament_install'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaus_splat_slam_cpp) by extensions ['colcon_pkg']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaus_splat_slam_cpp) by extension 'colcon_pkg'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaus_splat_slam_cpp) by extensions ['colcon_meta']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaus_splat_slam_cpp) by extension 'colcon_meta'
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaus_splat_slam_cpp) by extensions ['ros']
+[0.144s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaus_splat_slam_cpp) by extension 'ros'
+[0.146s] DEBUG:colcon.colcon_core.package_identification:Package 'src/gaus_splat_slam_cpp' with type 'ros.ament_cmake' and name 'gaus_splat_slam_cpp'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_interface) by extensions ['ignore', 'ignore_ament_install']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_interface) by extension 'ignore'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_interface) by extension 'ignore_ament_install'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_interface) by extensions ['colcon_pkg']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_interface) by extension 'colcon_pkg'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_interface) by extensions ['colcon_meta']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_interface) by extension 'colcon_meta'
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_interface) by extensions ['ros']
+[0.146s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_interface) by extension 'ros'
+[0.147s] DEBUG:colcon.colcon_core.package_identification:Package 'src/gaussian_splatting_interface' with type 'ros.ament_cmake' and name 'gaussian_splatting_interface'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_slam) by extensions ['ignore', 'ignore_ament_install']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_slam) by extension 'ignore'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_slam) by extension 'ignore_ament_install'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_slam) by extensions ['colcon_pkg']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_slam) by extension 'colcon_pkg'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_slam) by extensions ['colcon_meta']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_slam) by extension 'colcon_meta'
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_slam) by extensions ['ros']
+[0.147s] Level 1:colcon.colcon_core.package_identification:_identify(src/gaussian_splatting_slam) by extension 'ros'
+[0.148s] DEBUG:colcon.colcon_core.package_identification:Package 'src/gaussian_splatting_slam' with type 'ros.ament_python' and name 'gaussian_splatting_slam'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools) by extension 'ignore'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools) by extension 'ignore_ament_install'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools) by extensions ['colcon_pkg']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools) by extension 'colcon_pkg'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools) by extensions ['colcon_meta']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools) by extension 'colcon_meta'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools) by extensions ['ros']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools) by extension 'ros'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools) by extensions ['cmake', 'python']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools) by extension 'cmake'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools) by extension 'python'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools) by extensions ['python_setup_py']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools) by extension 'python_setup_py'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_complementary_filter) by extensions ['ignore', 'ignore_ament_install']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_complementary_filter) by extension 'ignore'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_complementary_filter) by extension 'ignore_ament_install'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_complementary_filter) by extensions ['colcon_pkg']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_complementary_filter) by extension 'colcon_pkg'
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_complementary_filter) by extensions ['colcon_meta']
+[0.148s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_complementary_filter) by extension 'colcon_meta'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_complementary_filter) by extensions ['ros']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_complementary_filter) by extension 'ros'
+[0.149s] DEBUG:colcon.colcon_core.package_identification:Package 'src/imu_tools/imu_complementary_filter' with type 'ros.ament_cmake' and name 'imu_complementary_filter'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_filter_madgwick) by extensions ['ignore', 'ignore_ament_install']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_filter_madgwick) by extension 'ignore'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_filter_madgwick) by extension 'ignore_ament_install'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_filter_madgwick) by extensions ['colcon_pkg']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_filter_madgwick) by extension 'colcon_pkg'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_filter_madgwick) by extensions ['colcon_meta']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_filter_madgwick) by extension 'colcon_meta'
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_filter_madgwick) by extensions ['ros']
+[0.149s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_filter_madgwick) by extension 'ros'
+[0.150s] DEBUG:colcon.colcon_core.package_identification:Package 'src/imu_tools/imu_filter_madgwick' with type 'ros.ament_cmake' and name 'imu_filter_madgwick'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_tools) by extensions ['ignore', 'ignore_ament_install']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_tools) by extension 'ignore'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_tools) by extension 'ignore_ament_install'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_tools) by extensions ['colcon_pkg']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_tools) by extension 'colcon_pkg'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_tools) by extensions ['colcon_meta']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_tools) by extension 'colcon_meta'
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_tools) by extensions ['ros']
+[0.150s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/imu_tools) by extension 'ros'
+[0.151s] DEBUG:colcon.colcon_core.package_identification:Package 'src/imu_tools/imu_tools' with type 'ros.ament_cmake' and name 'imu_tools'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/rviz_imu_plugin) by extensions ['ignore', 'ignore_ament_install']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/rviz_imu_plugin) by extension 'ignore'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/rviz_imu_plugin) by extension 'ignore_ament_install'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/rviz_imu_plugin) by extensions ['colcon_pkg']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/rviz_imu_plugin) by extension 'colcon_pkg'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/rviz_imu_plugin) by extensions ['colcon_meta']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/rviz_imu_plugin) by extension 'colcon_meta'
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/rviz_imu_plugin) by extensions ['ros']
+[0.151s] Level 1:colcon.colcon_core.package_identification:_identify(src/imu_tools/rviz_imu_plugin) by extension 'ros'
+[0.152s] DEBUG:colcon.colcon_core.package_identification:Package 'src/imu_tools/rviz_imu_plugin' with type 'ros.ament_cmake' and name 'rviz_imu_plugin'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/pose_estimator_python) by extensions ['ignore', 'ignore_ament_install']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/pose_estimator_python) by extension 'ignore'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/pose_estimator_python) by extension 'ignore_ament_install'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/pose_estimator_python) by extensions ['colcon_pkg']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/pose_estimator_python) by extension 'colcon_pkg'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/pose_estimator_python) by extensions ['colcon_meta']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/pose_estimator_python) by extension 'colcon_meta'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/pose_estimator_python) by extensions ['ros']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/pose_estimator_python) by extension 'ros'
+[0.152s] DEBUG:colcon.colcon_core.package_identification:Package 'src/pose_estimator_python' with type 'ros.ament_python' and name 'pose_estimator_python'
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['ignore', 'ignore_ament_install']
+[0.152s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'ignore'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'ignore_ament_install'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['colcon_pkg']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'colcon_pkg'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['colcon_meta']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'colcon_meta'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['ros']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'ros'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['cmake', 'python']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'cmake'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'python'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extensions ['python_setup_py']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros) by extension 'python_setup_py'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extensions ['ignore', 'ignore_ament_install']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extension 'ignore'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extension 'ignore_ament_install'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extensions ['colcon_pkg']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extension 'colcon_pkg'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extensions ['colcon_meta']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extension 'colcon_meta'
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extensions ['ros']
+[0.153s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera) by extension 'ros'
+[0.157s] DEBUG:colcon.colcon_core.package_identification:Package 'src/realsense-ros/realsense2_camera' with type 'ros.ament_cmake' and name 'realsense2_camera'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extension 'ignore_ament_install'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extensions ['colcon_pkg']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extension 'colcon_pkg'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extensions ['colcon_meta']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extension 'colcon_meta'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extensions ['ros']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_camera_msgs) by extension 'ros'
+[0.158s] DEBUG:colcon.colcon_core.package_identification:Package 'src/realsense-ros/realsense2_camera_msgs' with type 'ros.ament_cmake' and name 'realsense2_camera_msgs'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extensions ['ignore', 'ignore_ament_install']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extension 'ignore'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extension 'ignore_ament_install'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extensions ['colcon_pkg']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extension 'colcon_pkg'
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extensions ['colcon_meta']
+[0.158s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extension 'colcon_meta'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extensions ['ros']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/realsense2_description) by extension 'ros'
+[0.159s] DEBUG:colcon.colcon_core.package_identification:Package 'src/realsense-ros/realsense2_description' with type 'ros.ament_cmake' and name 'realsense2_description'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['ignore', 'ignore_ament_install']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'ignore'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'ignore_ament_install'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['colcon_pkg']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'colcon_pkg'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['colcon_meta']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'colcon_meta'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['ros']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'ros'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['cmake', 'python']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'cmake'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'python'
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extensions ['python_setup_py']
+[0.159s] Level 1:colcon.colcon_core.package_identification:_identify(src/realsense-ros/scripts) by extension 'python_setup_py'
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(recursive) using defaults
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) discover
+[0.159s] Level 1:colcon.colcon_core.package_discovery:discover_packages(ignore) using defaults
+[0.160s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) discover
+[0.160s] Level 1:colcon.colcon_core.package_discovery:discover_packages(path) using defaults
+[0.176s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) check parameters
+[0.176s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) discover
+[0.178s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 11 installed packages in /home/lorin/ws_ros/install
+[0.179s] DEBUG:colcon.colcon_installed_package_information.package_discovery:Found 290 installed packages in /opt/ros/jazzy
+[0.180s] Level 1:colcon.colcon_core.package_discovery:discover_packages(prefix_path) using defaults
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_interface' build argument 'cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_interface' build argument 'cmake_target' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_interface' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_interface' build argument 'cmake_clean_cache' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_interface' build argument 'cmake_clean_first' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_interface' build argument 'cmake_force_configure' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_interface' build argument 'ament_cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_interface' build argument 'catkin_cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_interface' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.215s] DEBUG:colcon.colcon_core.verb:Building package 'gaussian_splatting_interface' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lorin/ws_ros/build/gaussian_splatting_interface', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lorin/ws_ros/install/gaussian_splatting_interface', 'merge_install': False, 'path': '/home/lorin/ws_ros/src/gaussian_splatting_interface', 'symlink_install': True, 'test_result_base': None}
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_slam' build argument 'cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_slam' build argument 'cmake_target' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_slam' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_slam' build argument 'cmake_clean_cache' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_slam' build argument 'cmake_clean_first' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_slam' build argument 'cmake_force_configure' from command line to 'False'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_slam' build argument 'ament_cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_slam' build argument 'catkin_cmake_args' from command line to 'None'
+[0.215s] Level 5:colcon.colcon_core.verb:set package 'gaussian_splatting_slam' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.215s] DEBUG:colcon.colcon_core.verb:Building package 'gaussian_splatting_slam' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lorin/ws_ros/build/gaussian_splatting_slam', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lorin/ws_ros/install/gaussian_splatting_slam', 'merge_install': False, 'path': '/home/lorin/ws_ros/src/gaussian_splatting_slam', 'symlink_install': True, 'test_result_base': None}
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_complementary_filter' build argument 'cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_complementary_filter' build argument 'cmake_target' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_complementary_filter' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_complementary_filter' build argument 'cmake_clean_cache' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_complementary_filter' build argument 'cmake_clean_first' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_complementary_filter' build argument 'cmake_force_configure' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_complementary_filter' build argument 'ament_cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_complementary_filter' build argument 'catkin_cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_complementary_filter' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.216s] DEBUG:colcon.colcon_core.verb:Building package 'imu_complementary_filter' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lorin/ws_ros/build/imu_complementary_filter', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lorin/ws_ros/install/imu_complementary_filter', 'merge_install': False, 'path': '/home/lorin/ws_ros/src/imu_tools/imu_complementary_filter', 'symlink_install': True, 'test_result_base': None}
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_filter_madgwick' build argument 'cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_filter_madgwick' build argument 'cmake_target' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_filter_madgwick' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_filter_madgwick' build argument 'cmake_clean_cache' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_filter_madgwick' build argument 'cmake_clean_first' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_filter_madgwick' build argument 'cmake_force_configure' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_filter_madgwick' build argument 'ament_cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_filter_madgwick' build argument 'catkin_cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'imu_filter_madgwick' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.216s] DEBUG:colcon.colcon_core.verb:Building package 'imu_filter_madgwick' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lorin/ws_ros/build/imu_filter_madgwick', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lorin/ws_ros/install/imu_filter_madgwick', 'merge_install': False, 'path': '/home/lorin/ws_ros/src/imu_tools/imu_filter_madgwick', 'symlink_install': True, 'test_result_base': None}
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pose_estimator_python' build argument 'cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pose_estimator_python' build argument 'cmake_target' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pose_estimator_python' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pose_estimator_python' build argument 'cmake_clean_cache' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pose_estimator_python' build argument 'cmake_clean_first' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pose_estimator_python' build argument 'cmake_force_configure' from command line to 'False'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pose_estimator_python' build argument 'ament_cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pose_estimator_python' build argument 'catkin_cmake_args' from command line to 'None'
+[0.216s] Level 5:colcon.colcon_core.verb:set package 'pose_estimator_python' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.216s] DEBUG:colcon.colcon_core.verb:Building package 'pose_estimator_python' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lorin/ws_ros/build/pose_estimator_python', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lorin/ws_ros/install/pose_estimator_python', 'merge_install': False, 'path': '/home/lorin/ws_ros/src/pose_estimator_python', 'symlink_install': True, 'test_result_base': None}
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_target' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_clean_cache' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_clean_first' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'cmake_force_configure' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'ament_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'catkin_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera_msgs' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.217s] DEBUG:colcon.colcon_core.verb:Building package 'realsense2_camera_msgs' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lorin/ws_ros/build/realsense2_camera_msgs', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lorin/ws_ros/install/realsense2_camera_msgs', 'merge_install': False, 'path': '/home/lorin/ws_ros/src/realsense-ros/realsense2_camera_msgs', 'symlink_install': True, 'test_result_base': None}
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rviz_imu_plugin' build argument 'cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rviz_imu_plugin' build argument 'cmake_target' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rviz_imu_plugin' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rviz_imu_plugin' build argument 'cmake_clean_cache' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rviz_imu_plugin' build argument 'cmake_clean_first' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rviz_imu_plugin' build argument 'cmake_force_configure' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rviz_imu_plugin' build argument 'ament_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rviz_imu_plugin' build argument 'catkin_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'rviz_imu_plugin' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.217s] DEBUG:colcon.colcon_core.verb:Building package 'rviz_imu_plugin' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lorin/ws_ros/build/rviz_imu_plugin', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lorin/ws_ros/install/rviz_imu_plugin', 'merge_install': False, 'path': '/home/lorin/ws_ros/src/imu_tools/rviz_imu_plugin', 'symlink_install': True, 'test_result_base': None}
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'gaus_splat_slam_cpp' build argument 'cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'gaus_splat_slam_cpp' build argument 'cmake_target' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'gaus_splat_slam_cpp' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'gaus_splat_slam_cpp' build argument 'cmake_clean_cache' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'gaus_splat_slam_cpp' build argument 'cmake_clean_first' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'gaus_splat_slam_cpp' build argument 'cmake_force_configure' from command line to 'False'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'gaus_splat_slam_cpp' build argument 'ament_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'gaus_splat_slam_cpp' build argument 'catkin_cmake_args' from command line to 'None'
+[0.217s] Level 5:colcon.colcon_core.verb:set package 'gaus_splat_slam_cpp' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.217s] DEBUG:colcon.colcon_core.verb:Building package 'gaus_splat_slam_cpp' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lorin/ws_ros/build/gaus_splat_slam_cpp', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lorin/ws_ros/install/gaus_splat_slam_cpp', 'merge_install': False, 'path': '/home/lorin/ws_ros/src/gaus_splat_slam_cpp', 'symlink_install': True, 'test_result_base': None}
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'imu_tools' build argument 'cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'imu_tools' build argument 'cmake_target' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'imu_tools' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'imu_tools' build argument 'cmake_clean_cache' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'imu_tools' build argument 'cmake_clean_first' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'imu_tools' build argument 'cmake_force_configure' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'imu_tools' build argument 'ament_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'imu_tools' build argument 'catkin_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'imu_tools' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.218s] DEBUG:colcon.colcon_core.verb:Building package 'imu_tools' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lorin/ws_ros/build/imu_tools', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lorin/ws_ros/install/imu_tools', 'merge_install': False, 'path': '/home/lorin/ws_ros/src/imu_tools/imu_tools', 'symlink_install': True, 'test_result_base': None}
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_target' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_clean_cache' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_clean_first' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'cmake_force_configure' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'ament_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'catkin_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_camera' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.218s] DEBUG:colcon.colcon_core.verb:Building package 'realsense2_camera' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lorin/ws_ros/build/realsense2_camera', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lorin/ws_ros/install/realsense2_camera', 'merge_install': False, 'path': '/home/lorin/ws_ros/src/realsense-ros/realsense2_camera', 'symlink_install': True, 'test_result_base': None}
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_target' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_target_skip_unavailable' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_clean_cache' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_clean_first' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'cmake_force_configure' from command line to 'False'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'ament_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'catkin_cmake_args' from command line to 'None'
+[0.218s] Level 5:colcon.colcon_core.verb:set package 'realsense2_description' build argument 'catkin_skip_building_tests' from command line to 'False'
+[0.218s] DEBUG:colcon.colcon_core.verb:Building package 'realsense2_description' with the following arguments: {'ament_cmake_args': None, 'build_base': '/home/lorin/ws_ros/build/realsense2_description', 'catkin_cmake_args': None, 'catkin_skip_building_tests': False, 'cmake_args': None, 'cmake_clean_cache': False, 'cmake_clean_first': False, 'cmake_force_configure': False, 'cmake_target': None, 'cmake_target_skip_unavailable': False, 'install_base': '/home/lorin/ws_ros/install/realsense2_description', 'merge_install': False, 'path': '/home/lorin/ws_ros/src/realsense-ros/realsense2_description', 'symlink_install': True, 'test_result_base': None}
+[0.218s] INFO:colcon.colcon_core.executor:Executing jobs using 'parallel' executor
+[0.219s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete
+[0.220s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lorin/ws_ros/src/realsense-ros/realsense2_camera_msgs' with build type 'ament_cmake'
+[0.220s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lorin/ws_ros/src/realsense-ros/realsense2_camera_msgs'
+[0.222s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_core.shell.bat': Not used on non-Windows systems
+[0.222s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.222s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.225s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lorin/ws_ros/src/gaussian_splatting_interface' with build type 'ament_cmake'
+[0.225s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lorin/ws_ros/src/gaussian_splatting_interface'
+[0.225s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.225s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.228s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lorin/ws_ros/src/imu_tools/imu_complementary_filter' with build type 'ament_cmake'
+[0.228s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lorin/ws_ros/src/imu_tools/imu_complementary_filter'
+[0.228s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.228s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.231s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lorin/ws_ros/src/imu_tools/imu_filter_madgwick' with build type 'ament_cmake'
+[0.231s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lorin/ws_ros/src/imu_tools/imu_filter_madgwick'
+[0.231s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.231s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.233s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lorin/ws_ros/src/imu_tools/rviz_imu_plugin' with build type 'ament_cmake'
+[0.233s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lorin/ws_ros/src/imu_tools/rviz_imu_plugin'
+[0.234s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.234s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.237s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lorin/ws_ros/src/gaussian_splatting_slam' with build type 'ament_python'
+[0.237s] Level 1:colcon.colcon_core.shell:create_environment_hook('gaussian_splatting_slam', 'ament_prefix_path')
+[0.237s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaussian_splatting_slam/share/gaussian_splatting_slam/hook/ament_prefix_path.ps1'
+[0.238s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/gaussian_splatting_slam/share/gaussian_splatting_slam/hook/ament_prefix_path.dsv'
+[0.238s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaussian_splatting_slam/share/gaussian_splatting_slam/hook/ament_prefix_path.sh'
+[0.239s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.239s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.241s] INFO:colcon.colcon_ros.task.ament_python.build:Building ROS package in '/home/lorin/ws_ros/src/pose_estimator_python' with build type 'ament_python'
+[0.241s] Level 1:colcon.colcon_core.shell:create_environment_hook('pose_estimator_python', 'ament_prefix_path')
+[0.241s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/pose_estimator_python/share/pose_estimator_python/hook/ament_prefix_path.ps1'
+[0.242s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/pose_estimator_python/share/pose_estimator_python/hook/ament_prefix_path.dsv'
+[0.242s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/pose_estimator_python/share/pose_estimator_python/hook/ament_prefix_path.sh'
+[0.242s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.242s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.249s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/realsense2_camera_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/realsense2_camera_msgs -- -j24 -l24
+[0.250s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/gaussian_splatting_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/gaussian_splatting_interface -- -j24 -l24
+[0.252s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/imu_complementary_filter': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/imu_complementary_filter -- -j24 -l24
+[0.254s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/imu_filter_madgwick': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/imu_filter_madgwick -- -j24 -l24
+[0.255s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/rviz_imu_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/rviz_imu_plugin -- -j24 -l24
+[0.449s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lorin/ws_ros/src/gaussian_splatting_slam'
+[0.450s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.450s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.633s] INFO:colcon.colcon_core.task.python.build:Building Python package in '/home/lorin/ws_ros/src/pose_estimator_python'
+[0.633s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.633s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.637s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/imu_complementary_filter' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/imu_complementary_filter -- -j24 -l24
+[0.646s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/imu_complementary_filter': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lorin/ws_ros/build/imu_complementary_filter
+[0.646s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/imu_filter_madgwick' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/imu_filter_madgwick -- -j24 -l24
+[0.647s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/imu_filter_madgwick': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lorin/ws_ros/build/imu_filter_madgwick
+[0.647s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/rviz_imu_plugin' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/rviz_imu_plugin -- -j24 -l24
+[0.648s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/rviz_imu_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lorin/ws_ros/build/rviz_imu_plugin
+[0.651s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/gaussian_splatting_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/gaussian_splatting_interface -- -j24 -l24
+[0.652s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/gaussian_splatting_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lorin/ws_ros/build/gaussian_splatting_interface
+[0.653s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/realsense2_camera_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/realsense2_camera_msgs -- -j24 -l24
+[0.654s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/realsense2_camera_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lorin/ws_ros/build/realsense2_camera_msgs
+[0.665s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(imu_complementary_filter)
+[0.667s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/imu_complementary_filter' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lorin/ws_ros/build/imu_complementary_filter
+[0.679s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_complementary_filter' for CMake module files
+[0.683s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_complementary_filter' for CMake config files
+[0.683s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_complementary_filter', 'cmake_prefix_path')
+[0.683s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/hook/cmake_prefix_path.ps1'
+[0.684s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/hook/cmake_prefix_path.dsv'
+[0.684s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/hook/cmake_prefix_path.sh'
+[0.685s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_complementary_filter/lib'
+[0.685s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_complementary_filter', 'ld_library_path_lib')
+[0.685s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/hook/ld_library_path_lib.ps1'
+[0.685s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/hook/ld_library_path_lib.dsv'
+[0.686s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/hook/ld_library_path_lib.sh'
+[0.686s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_complementary_filter/bin'
+[0.686s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_complementary_filter/lib/pkgconfig/imu_complementary_filter.pc'
+[0.686s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_complementary_filter/lib/python3.12/site-packages'
+[0.686s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_complementary_filter/bin'
+[0.687s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/package.ps1'
+[0.687s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/package.dsv'
+[0.688s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/package.sh'
+[0.688s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/package.bash'
+[0.688s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/package.zsh'
+[0.689s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/imu_complementary_filter/share/colcon-core/packages/imu_complementary_filter)
+[0.689s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(imu_complementary_filter)
+[0.689s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_complementary_filter' for CMake module files
+[0.690s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_complementary_filter' for CMake config files
+[0.690s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_complementary_filter', 'cmake_prefix_path')
+[0.690s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/hook/cmake_prefix_path.ps1'
+[0.690s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/hook/cmake_prefix_path.dsv'
+[0.691s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/hook/cmake_prefix_path.sh'
+[0.692s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_complementary_filter/lib'
+[0.692s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_complementary_filter', 'ld_library_path_lib')
+[0.692s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/hook/ld_library_path_lib.ps1'
+[0.693s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/hook/ld_library_path_lib.dsv'
+[0.694s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/hook/ld_library_path_lib.sh'
+[0.694s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_complementary_filter/bin'
+[0.694s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_complementary_filter/lib/pkgconfig/imu_complementary_filter.pc'
+[0.694s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_complementary_filter/lib/python3.12/site-packages'
+[0.694s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_complementary_filter/bin'
+[0.695s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/package.ps1'
+[0.695s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/package.dsv'
+[0.695s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/package.sh'
+[0.696s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/package.bash'
+[0.696s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_complementary_filter/share/imu_complementary_filter/package.zsh'
+[0.696s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/imu_complementary_filter/share/colcon-core/packages/imu_complementary_filter)
+[0.697s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rviz_imu_plugin)
+[0.697s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/rviz_imu_plugin' for CMake module files
+[0.698s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/rviz_imu_plugin' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lorin/ws_ros/build/rviz_imu_plugin
+[0.698s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/rviz_imu_plugin' for CMake config files
+[0.698s] Level 1:colcon.colcon_core.shell:create_environment_hook('rviz_imu_plugin', 'cmake_prefix_path')
+[0.698s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/hook/cmake_prefix_path.ps1'
+[0.699s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/hook/cmake_prefix_path.dsv'
+[0.699s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/hook/cmake_prefix_path.sh'
+[0.699s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/rviz_imu_plugin/lib'
+[0.699s] Level 1:colcon.colcon_core.shell:create_environment_hook('rviz_imu_plugin', 'ld_library_path_lib')
+[0.700s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/hook/ld_library_path_lib.ps1'
+[0.700s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/hook/ld_library_path_lib.dsv'
+[0.700s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/hook/ld_library_path_lib.sh'
+[0.700s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/rviz_imu_plugin/bin'
+[0.701s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/rviz_imu_plugin/lib/pkgconfig/rviz_imu_plugin.pc'
+[0.701s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/rviz_imu_plugin/lib/python3.12/site-packages'
+[0.701s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/rviz_imu_plugin/bin'
+[0.701s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/package.ps1'
+[0.702s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/package.dsv'
+[0.702s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/package.sh'
+[0.702s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/package.bash'
+[0.702s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/package.zsh'
+[0.703s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/rviz_imu_plugin/share/colcon-core/packages/rviz_imu_plugin)
+[0.703s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(rviz_imu_plugin)
+[0.703s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/rviz_imu_plugin' for CMake module files
+[0.704s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/rviz_imu_plugin' for CMake config files
+[0.704s] Level 1:colcon.colcon_core.shell:create_environment_hook('rviz_imu_plugin', 'cmake_prefix_path')
+[0.704s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/hook/cmake_prefix_path.ps1'
+[0.704s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/hook/cmake_prefix_path.dsv'
+[0.704s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/hook/cmake_prefix_path.sh'
+[0.705s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/rviz_imu_plugin/lib'
+[0.705s] Level 1:colcon.colcon_core.shell:create_environment_hook('rviz_imu_plugin', 'ld_library_path_lib')
+[0.705s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/hook/ld_library_path_lib.ps1'
+[0.705s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/hook/ld_library_path_lib.dsv'
+[0.706s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/hook/ld_library_path_lib.sh'
+[0.706s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/rviz_imu_plugin/bin'
+[0.706s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/rviz_imu_plugin/lib/pkgconfig/rviz_imu_plugin.pc'
+[0.706s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/rviz_imu_plugin/lib/python3.12/site-packages'
+[0.707s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/rviz_imu_plugin/bin'
+[0.707s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/package.ps1'
+[0.707s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/package.dsv'
+[0.708s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/package.sh'
+[0.708s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/package.bash'
+[0.708s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/package.zsh'
+[0.709s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/rviz_imu_plugin/share/colcon-core/packages/rviz_imu_plugin)
+[0.709s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(imu_filter_madgwick)
+[0.709s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_filter_madgwick' for CMake module files
+[0.710s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/imu_filter_madgwick' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lorin/ws_ros/build/imu_filter_madgwick
+[0.710s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_filter_madgwick' for CMake config files
+[0.710s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_filter_madgwick', 'cmake_prefix_path')
+[0.710s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/hook/cmake_prefix_path.ps1'
+[0.711s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/hook/cmake_prefix_path.dsv'
+[0.711s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/hook/cmake_prefix_path.sh'
+[0.713s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_filter_madgwick/lib'
+[0.713s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_filter_madgwick', 'ld_library_path_lib')
+[0.713s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/hook/ld_library_path_lib.ps1'
+[0.713s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/hook/ld_library_path_lib.dsv'
+[0.713s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/hook/ld_library_path_lib.sh'
+[0.714s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_filter_madgwick/bin'
+[0.714s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_filter_madgwick/lib/pkgconfig/imu_filter_madgwick.pc'
+[0.714s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_filter_madgwick/lib/python3.12/site-packages'
+[0.714s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_filter_madgwick/bin'
+[0.714s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/package.ps1'
+[0.715s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/package.dsv'
+[0.715s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/package.sh'
+[0.715s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/package.bash'
+[0.715s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/package.zsh'
+[0.716s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/imu_filter_madgwick/share/colcon-core/packages/imu_filter_madgwick)
+[0.716s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(imu_filter_madgwick)
+[0.716s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_filter_madgwick' for CMake module files
+[0.717s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_filter_madgwick' for CMake config files
+[0.717s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_filter_madgwick', 'cmake_prefix_path')
+[0.717s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/hook/cmake_prefix_path.ps1'
+[0.717s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/hook/cmake_prefix_path.dsv'
+[0.717s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/hook/cmake_prefix_path.sh'
+[0.718s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_filter_madgwick/lib'
+[0.718s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_filter_madgwick', 'ld_library_path_lib')
+[0.718s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/hook/ld_library_path_lib.ps1'
+[0.719s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/hook/ld_library_path_lib.dsv'
+[0.719s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/hook/ld_library_path_lib.sh'
+[0.719s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_filter_madgwick/bin'
+[0.719s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_filter_madgwick/lib/pkgconfig/imu_filter_madgwick.pc'
+[0.719s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_filter_madgwick/lib/python3.12/site-packages'
+[0.720s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_filter_madgwick/bin'
+[0.720s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/package.ps1'
+[0.720s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/package.dsv'
+[0.721s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/package.sh'
+[0.721s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/package.bash'
+[0.721s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/package.zsh'
+[0.722s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/imu_filter_madgwick/share/colcon-core/packages/imu_filter_madgwick)
+[0.722s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lorin/ws_ros/src/imu_tools/imu_tools' with build type 'ament_cmake'
+[0.722s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lorin/ws_ros/src/imu_tools/imu_tools'
+[0.722s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.722s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.726s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gaussian_splatting_interface)
+[0.726s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_interface' for CMake module files
+[0.727s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/gaussian_splatting_interface' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lorin/ws_ros/build/gaussian_splatting_interface
+[0.727s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_interface' for CMake config files
+[0.727s] Level 1:colcon.colcon_core.shell:create_environment_hook('gaussian_splatting_interface', 'cmake_prefix_path')
+[0.727s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/cmake_prefix_path.ps1'
+[0.728s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/cmake_prefix_path.dsv'
+[0.728s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/cmake_prefix_path.sh'
+[0.728s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_interface/lib'
+[0.728s] Level 1:colcon.colcon_core.shell:create_environment_hook('gaussian_splatting_interface', 'ld_library_path_lib')
+[0.728s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/ld_library_path_lib.ps1'
+[0.729s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/ld_library_path_lib.dsv'
+[0.729s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/ld_library_path_lib.sh'
+[0.729s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_interface/bin'
+[0.729s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_interface/lib/pkgconfig/gaussian_splatting_interface.pc'
+[0.730s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages'
+[0.730s] Level 1:colcon.colcon_core.shell:create_environment_hook('gaussian_splatting_interface', 'pythonpath')
+[0.730s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/pythonpath.ps1'
+[0.732s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/pythonpath.dsv'
+[0.732s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/pythonpath.sh'
+[0.733s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_interface/bin'
+[0.733s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/package.ps1'
+[0.734s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/package.dsv'
+[0.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/package.sh'
+[0.734s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/package.bash'
+[0.735s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/package.zsh'
+[0.735s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/gaussian_splatting_interface/share/colcon-core/packages/gaussian_splatting_interface)
+[0.735s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gaussian_splatting_interface)
+[0.736s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_interface' for CMake module files
+[0.736s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_interface' for CMake config files
+[0.736s] Level 1:colcon.colcon_core.shell:create_environment_hook('gaussian_splatting_interface', 'cmake_prefix_path')
+[0.736s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/cmake_prefix_path.ps1'
+[0.737s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/cmake_prefix_path.dsv'
+[0.737s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/cmake_prefix_path.sh'
+[0.737s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_interface/lib'
+[0.737s] Level 1:colcon.colcon_core.shell:create_environment_hook('gaussian_splatting_interface', 'ld_library_path_lib')
+[0.738s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/ld_library_path_lib.ps1'
+[0.738s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/ld_library_path_lib.dsv'
+[0.738s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/ld_library_path_lib.sh'
+[0.738s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_interface/bin'
+[0.738s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_interface/lib/pkgconfig/gaussian_splatting_interface.pc'
+[0.739s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages'
+[0.739s] Level 1:colcon.colcon_core.shell:create_environment_hook('gaussian_splatting_interface', 'pythonpath')
+[0.739s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/pythonpath.ps1'
+[0.739s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/pythonpath.dsv'
+[0.739s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/hook/pythonpath.sh'
+[0.740s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_interface/bin'
+[0.740s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/package.ps1'
+[0.741s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/package.dsv'
+[0.741s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/package.sh'
+[0.741s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/package.bash'
+[0.742s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaussian_splatting_interface/share/gaussian_splatting_interface/package.zsh'
+[0.742s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/gaussian_splatting_interface/share/colcon-core/packages/gaussian_splatting_interface)
+[0.744s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/imu_tools': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/gaussian_splatting_interface:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64 /usr/bin/cmake --build /home/lorin/ws_ros/build/imu_tools -- -j24 -l24
+[0.744s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_camera_msgs)
+[0.745s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera_msgs' for CMake module files
+[0.745s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/realsense2_camera_msgs' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lorin/ws_ros/build/realsense2_camera_msgs
+[0.745s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera_msgs' for CMake config files
+[0.746s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera_msgs', 'cmake_prefix_path')
+[0.746s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.ps1'
+[0.746s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.dsv'
+[0.746s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.sh'
+[0.747s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera_msgs/lib'
+[0.747s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera_msgs', 'ld_library_path_lib')
+[0.747s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.ps1'
+[0.747s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.dsv'
+[0.747s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.sh'
+[0.748s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera_msgs/bin'
+[0.748s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera_msgs/lib/pkgconfig/realsense2_camera_msgs.pc'
+[0.748s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera_msgs/lib/python3.12/site-packages'
+[0.748s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera_msgs', 'pythonpath')
+[0.748s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/pythonpath.ps1'
+[0.748s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/pythonpath.dsv'
+[0.749s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/pythonpath.sh'
+[0.749s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera_msgs/bin'
+[0.749s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.ps1'
+[0.750s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.dsv'
+[0.750s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.sh'
+[0.750s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.bash'
+[0.751s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.zsh'
+[0.751s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/realsense2_camera_msgs/share/colcon-core/packages/realsense2_camera_msgs)
+[0.751s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_camera_msgs)
+[0.751s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera_msgs' for CMake module files
+[0.752s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera_msgs' for CMake config files
+[0.752s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera_msgs', 'cmake_prefix_path')
+[0.752s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.ps1'
+[0.752s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.dsv'
+[0.753s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/cmake_prefix_path.sh'
+[0.753s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera_msgs/lib'
+[0.753s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera_msgs', 'ld_library_path_lib')
+[0.753s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.ps1'
+[0.754s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.dsv'
+[0.754s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/ld_library_path_lib.sh'
+[0.754s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera_msgs/bin'
+[0.754s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera_msgs/lib/pkgconfig/realsense2_camera_msgs.pc'
+[0.754s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera_msgs/lib/python3.12/site-packages'
+[0.754s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera_msgs', 'pythonpath')
+[0.755s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/pythonpath.ps1'
+[0.755s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/pythonpath.dsv'
+[0.755s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/hook/pythonpath.sh'
+[0.756s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera_msgs/bin'
+[0.756s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.ps1'
+[0.756s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.dsv'
+[0.757s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.sh'
+[0.757s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.bash'
+[0.757s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_camera_msgs/share/realsense2_camera_msgs/package.zsh'
+[0.758s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/realsense2_camera_msgs/share/colcon-core/packages/realsense2_camera_msgs)
+[0.758s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lorin/ws_ros/src/gaus_splat_slam_cpp' with build type 'ament_cmake'
+[0.758s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lorin/ws_ros/src/gaus_splat_slam_cpp'
+[0.758s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.758s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.761s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lorin/ws_ros/src/realsense-ros/realsense2_camera' with build type 'ament_cmake'
+[0.761s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lorin/ws_ros/src/realsense-ros/realsense2_camera'
+[0.761s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.761s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.764s] INFO:colcon.colcon_ros.task.ament_cmake.build:Building ROS package in '/home/lorin/ws_ros/src/realsense-ros/realsense2_description' with build type 'ament_cmake'
+[0.764s] INFO:colcon.colcon_cmake.task.cmake.build:Building CMake package in '/home/lorin/ws_ros/src/realsense-ros/realsense2_description'
+[0.764s] INFO:colcon.colcon_core.shell:Skip shell extension 'powershell' for command environment: Not usable outside of PowerShell
+[0.764s] DEBUG:colcon.colcon_core.shell:Skip shell extension 'dsv' for command environment
+[0.769s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/gaus_splat_slam_cpp': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/gaussian_splatting_interface:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64 PYTHONPATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib/python3.12/site-packages:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages:/home/lorin/ws_ros/build/pose_estimator_python:/home/lorin/ws_ros/install/pose_estimator_python/lib/python3.12/site-packages:/home/lorin/ws_ros/build/gaussian_splatting_slam:/home/lorin/ws_ros/install/gaussian_splatting_slam/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/lorin/ws_ros/build/gaus_splat_slam_cpp -- -j24 -l24
+[0.772s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/realsense2_camera': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/home/lorin/ws_ros/install/gaussian_splatting_interface:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64: /usr/bin/cmake --build /home/lorin/ws_ros/build/realsense2_camera -- -j24 -l24
+[0.773s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/realsense2_description': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/home/lorin/ws_ros/install/gaussian_splatting_interface:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64: /usr/bin/cmake --build /home/lorin/ws_ros/build/realsense2_description -- -j24 -l24
+[0.779s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/imu_tools' returned '0': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/gaussian_splatting_interface:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64 /usr/bin/cmake --build /home/lorin/ws_ros/build/imu_tools -- -j24 -l24
+[0.780s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/imu_tools': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/gaussian_splatting_interface:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64 /usr/bin/cmake --install /home/lorin/ws_ros/build/imu_tools
+[0.797s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(imu_tools)
+[0.798s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_tools' for CMake module files
+[0.798s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/imu_tools' returned '0': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/gaussian_splatting_interface:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64 /usr/bin/cmake --install /home/lorin/ws_ros/build/imu_tools
+[0.799s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_tools' for CMake config files
+[0.799s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_tools', 'cmake_prefix_path')
+[0.799s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_tools/share/imu_tools/hook/cmake_prefix_path.ps1'
+[0.800s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/imu_tools/share/imu_tools/hook/cmake_prefix_path.dsv'
+[0.800s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_tools/share/imu_tools/hook/cmake_prefix_path.sh'
+[0.801s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_tools/bin'
+[0.801s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_tools/lib/pkgconfig/imu_tools.pc'
+[0.801s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_tools/lib/python3.12/site-packages'
+[0.802s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_tools/bin'
+[0.802s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_tools/share/imu_tools/package.ps1'
+[0.803s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/imu_tools/share/imu_tools/package.dsv'
+[0.803s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_tools/share/imu_tools/package.sh'
+[0.804s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_tools/share/imu_tools/package.bash'
+[0.804s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_tools/share/imu_tools/package.zsh'
+[0.804s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/imu_tools/share/colcon-core/packages/imu_tools)
+[0.805s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(imu_tools)
+[0.805s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_tools' for CMake module files
+[0.805s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_tools' for CMake config files
+[0.805s] Level 1:colcon.colcon_core.shell:create_environment_hook('imu_tools', 'cmake_prefix_path')
+[0.806s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_tools/share/imu_tools/hook/cmake_prefix_path.ps1'
+[0.806s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/imu_tools/share/imu_tools/hook/cmake_prefix_path.dsv'
+[0.806s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/imu_tools/share/imu_tools/hook/cmake_prefix_path.sh'
+[0.807s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_tools/bin'
+[0.807s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_tools/lib/pkgconfig/imu_tools.pc'
+[0.807s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_tools/lib/python3.12/site-packages'
+[0.807s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/imu_tools/bin'
+[0.807s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_tools/share/imu_tools/package.ps1'
+[0.808s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/imu_tools/share/imu_tools/package.dsv'
+[0.808s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_tools/share/imu_tools/package.sh'
+[0.808s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_tools/share/imu_tools/package.bash'
+[0.810s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/imu_tools/share/imu_tools/package.zsh'
+[0.810s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/imu_tools/share/colcon-core/packages/imu_tools)
+[0.811s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/realsense2_description' returned '0': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/home/lorin/ws_ros/install/gaussian_splatting_interface:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64: /usr/bin/cmake --build /home/lorin/ws_ros/build/realsense2_description -- -j24 -l24
+[0.813s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/realsense2_description': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/home/lorin/ws_ros/install/gaussian_splatting_interface:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64: /usr/bin/cmake --install /home/lorin/ws_ros/build/realsense2_description
+[0.831s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_description)
+[0.832s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_description' for CMake module files
+[0.833s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/realsense2_description' returned '0': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/home/lorin/ws_ros/install/gaussian_splatting_interface:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64: /usr/bin/cmake --install /home/lorin/ws_ros/build/realsense2_description
+[0.833s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_description' for CMake config files
+[0.833s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_description', 'cmake_prefix_path')
+[0.833s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.ps1'
+[0.834s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.dsv'
+[0.834s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.sh'
+[0.834s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_description/bin'
+[0.834s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_description/lib/pkgconfig/realsense2_description.pc'
+[0.835s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_description/lib/python3.12/site-packages'
+[0.835s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_description/bin'
+[0.835s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_description/share/realsense2_description/package.ps1'
+[0.836s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/realsense2_description/share/realsense2_description/package.dsv'
+[0.836s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_description/share/realsense2_description/package.sh'
+[0.836s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_description/share/realsense2_description/package.bash'
+[0.837s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_description/share/realsense2_description/package.zsh'
+[0.837s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/realsense2_description/share/colcon-core/packages/realsense2_description)
+[0.837s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_description)
+[0.837s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_description' for CMake module files
+[0.838s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_description' for CMake config files
+[0.838s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_description', 'cmake_prefix_path')
+[0.838s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.ps1'
+[0.838s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.dsv'
+[0.838s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_description/share/realsense2_description/hook/cmake_prefix_path.sh'
+[0.839s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_description/bin'
+[0.839s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_description/lib/pkgconfig/realsense2_description.pc'
+[0.839s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_description/lib/python3.12/site-packages'
+[0.840s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_description/bin'
+[0.840s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_description/share/realsense2_description/package.ps1'
+[0.840s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/realsense2_description/share/realsense2_description/package.dsv'
+[0.840s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_description/share/realsense2_description/package.sh'
+[0.841s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_description/share/realsense2_description/package.bash'
+[0.841s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_description/share/realsense2_description/package.zsh'
+[0.841s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/realsense2_description/share/colcon-core/packages/realsense2_description)
+[0.854s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/realsense2_camera' returned '0': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/home/lorin/ws_ros/install/gaussian_splatting_interface:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64: /usr/bin/cmake --build /home/lorin/ws_ros/build/realsense2_camera -- -j24 -l24
+[0.855s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/realsense2_camera': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/home/lorin/ws_ros/install/gaussian_splatting_interface:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64: /usr/bin/cmake --install /home/lorin/ws_ros/build/realsense2_camera
+[0.879s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_camera)
+[0.879s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/realsense2_camera' returned '0': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/home/lorin/ws_ros/install/gaussian_splatting_interface:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64: /usr/bin/cmake --install /home/lorin/ws_ros/build/realsense2_camera
+[0.879s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera' for CMake module files
+[0.880s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera' for CMake config files
+[0.880s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera', 'cmake_prefix_path')
+[0.880s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.ps1'
+[0.881s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.dsv'
+[0.881s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.sh'
+[0.881s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera/lib'
+[0.881s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera', 'ld_library_path_lib')
+[0.882s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.ps1'
+[0.882s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.dsv'
+[0.882s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.sh'
+[0.882s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera/bin'
+[0.882s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera/lib/pkgconfig/realsense2_camera.pc'
+[0.883s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera/lib/python3.12/site-packages'
+[0.883s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera/bin'
+[0.883s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/package.ps1'
+[0.883s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/package.dsv'
+[0.884s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/package.sh'
+[0.884s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/package.bash'
+[0.884s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/package.zsh'
+[0.885s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/realsense2_camera/share/colcon-core/packages/realsense2_camera)
+[0.885s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(realsense2_camera)
+[0.885s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera' for CMake module files
+[0.886s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera' for CMake config files
+[0.886s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera', 'cmake_prefix_path')
+[0.886s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.ps1'
+[0.887s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.dsv'
+[0.887s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/hook/cmake_prefix_path.sh'
+[0.887s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera/lib'
+[0.887s] Level 1:colcon.colcon_core.shell:create_environment_hook('realsense2_camera', 'ld_library_path_lib')
+[0.888s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.ps1'
+[0.888s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.dsv'
+[0.888s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/hook/ld_library_path_lib.sh'
+[0.888s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera/bin'
+[0.888s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera/lib/pkgconfig/realsense2_camera.pc'
+[0.889s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera/lib/python3.12/site-packages'
+[0.889s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/realsense2_camera/bin'
+[0.889s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/package.ps1'
+[0.889s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/package.dsv'
+[0.890s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/package.sh'
+[0.890s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/package.bash'
+[0.890s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/realsense2_camera/share/realsense2_camera/package.zsh'
+[0.891s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/realsense2_camera/share/colcon-core/packages/realsense2_camera)
+[1.150s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/gaussian_splatting_slam': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lorin/ws_ros/build/gaussian_splatting_slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lorin/ws_ros/install/gaussian_splatting_slam/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lorin/ws_ros/build/gaussian_splatting_slam/build --no-deps symlink_data
+[1.152s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/pose_estimator_python': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lorin/ws_ros/build/pose_estimator_python/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lorin/ws_ros/install/pose_estimator_python/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lorin/ws_ros/build/pose_estimator_python/build --no-deps symlink_data
+[1.680s] Level 1:colcon.colcon_core.shell:create_environment_hook('gaussian_splatting_slam', 'pythonpath_develop')
+[1.680s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/build/gaussian_splatting_slam/share/gaussian_splatting_slam/hook/pythonpath_develop.ps1'
+[1.681s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/gaussian_splatting_slam' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lorin/ws_ros/build/gaussian_splatting_slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lorin/ws_ros/install/gaussian_splatting_slam/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lorin/ws_ros/build/gaussian_splatting_slam/build --no-deps symlink_data
+[1.681s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/build/gaussian_splatting_slam/share/gaussian_splatting_slam/hook/pythonpath_develop.dsv'
+[1.682s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/build/gaussian_splatting_slam/share/gaussian_splatting_slam/hook/pythonpath_develop.sh'
+[1.683s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_slam' for CMake module files
+[1.683s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_slam' for CMake config files
+[1.684s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_slam/lib'
+[1.684s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_slam/bin'
+[1.684s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_slam/lib/pkgconfig/gaussian_splatting_slam.pc'
+[1.684s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_slam/lib/python3.12/site-packages'
+[1.684s] Level 1:colcon.colcon_core.shell:create_environment_hook('gaussian_splatting_slam', 'pythonpath')
+[1.685s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaussian_splatting_slam/share/gaussian_splatting_slam/hook/pythonpath.ps1'
+[1.685s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/gaussian_splatting_slam/share/gaussian_splatting_slam/hook/pythonpath.dsv'
+[1.685s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaussian_splatting_slam/share/gaussian_splatting_slam/hook/pythonpath.sh'
+[1.686s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaussian_splatting_slam/bin'
+[1.686s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gaussian_splatting_slam)
+[1.686s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaussian_splatting_slam/share/gaussian_splatting_slam/package.ps1'
+[1.686s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/gaussian_splatting_slam/share/gaussian_splatting_slam/package.dsv'
+[1.687s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaussian_splatting_slam/share/gaussian_splatting_slam/package.sh'
+[1.687s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaussian_splatting_slam/share/gaussian_splatting_slam/package.bash'
+[1.687s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaussian_splatting_slam/share/gaussian_splatting_slam/package.zsh'
+[1.687s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/gaussian_splatting_slam/share/colcon-core/packages/gaussian_splatting_slam)
+[1.688s] Level 1:colcon.colcon_core.shell:create_environment_hook('pose_estimator_python', 'pythonpath_develop')
+[1.688s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/build/pose_estimator_python/share/pose_estimator_python/hook/pythonpath_develop.ps1'
+[1.689s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/build/pose_estimator_python/share/pose_estimator_python/hook/pythonpath_develop.dsv'
+[1.689s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/pose_estimator_python' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lorin/ws_ros/build/pose_estimator_python/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lorin/ws_ros/install/pose_estimator_python/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lorin/ws_ros/build/pose_estimator_python/build --no-deps symlink_data
+[1.690s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/build/pose_estimator_python/share/pose_estimator_python/hook/pythonpath_develop.sh'
+[1.690s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/pose_estimator_python' for CMake module files
+[1.690s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/pose_estimator_python' for CMake config files
+[1.691s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/pose_estimator_python/lib'
+[1.691s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/pose_estimator_python/bin'
+[1.691s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/pose_estimator_python/lib/pkgconfig/pose_estimator_python.pc'
+[1.691s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/pose_estimator_python/lib/python3.12/site-packages'
+[1.691s] Level 1:colcon.colcon_core.shell:create_environment_hook('pose_estimator_python', 'pythonpath')
+[1.691s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/pose_estimator_python/share/pose_estimator_python/hook/pythonpath.ps1'
+[1.692s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/pose_estimator_python/share/pose_estimator_python/hook/pythonpath.dsv'
+[1.692s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/pose_estimator_python/share/pose_estimator_python/hook/pythonpath.sh'
+[1.692s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/pose_estimator_python/bin'
+[1.692s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(pose_estimator_python)
+[1.693s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/pose_estimator_python/share/pose_estimator_python/package.ps1'
+[1.693s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/pose_estimator_python/share/pose_estimator_python/package.dsv'
+[1.693s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/pose_estimator_python/share/pose_estimator_python/package.sh'
+[1.694s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/pose_estimator_python/share/pose_estimator_python/package.bash'
+[1.694s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/pose_estimator_python/share/pose_estimator_python/package.zsh'
+[1.694s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/pose_estimator_python/share/colcon-core/packages/pose_estimator_python)
+[16.346s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/gaus_splat_slam_cpp' returned '0': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/gaussian_splatting_interface:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64 PYTHONPATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib/python3.12/site-packages:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages:/home/lorin/ws_ros/build/pose_estimator_python:/home/lorin/ws_ros/install/pose_estimator_python/lib/python3.12/site-packages:/home/lorin/ws_ros/build/gaussian_splatting_slam:/home/lorin/ws_ros/install/gaussian_splatting_slam/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --build /home/lorin/ws_ros/build/gaus_splat_slam_cpp -- -j24 -l24
+[16.347s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoking command in '/home/lorin/ws_ros/build/gaus_splat_slam_cpp': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/gaussian_splatting_interface:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64 PYTHONPATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib/python3.12/site-packages:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages:/home/lorin/ws_ros/build/pose_estimator_python:/home/lorin/ws_ros/install/pose_estimator_python/lib/python3.12/site-packages:/home/lorin/ws_ros/build/gaussian_splatting_slam:/home/lorin/ws_ros/install/gaussian_splatting_slam/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/lorin/ws_ros/build/gaus_splat_slam_cpp
+[16.364s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gaus_splat_slam_cpp)
+[16.364s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaus_splat_slam_cpp' for CMake module files
+[16.364s] DEBUG:colcon.colcon_core.event_handler.log_command:Invoked command in '/home/lorin/ws_ros/build/gaus_splat_slam_cpp' returned '0': CMAKE_PREFIX_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs:/home/lorin/ws_ros/install/gaussian_splatting_interface:/home/lorin/ws_ros/install/imu_tools:/home/lorin/ws_ros/install/rviz_imu_plugin:/home/lorin/ws_ros/install/realsense2_description:/home/lorin/ws_ros/install/realsense2_camera:/home/lorin/ws_ros/install/gaus_splat_slam_cpp:/home/lorin/ws_ros/install/imu_filter_madgwick:/home/lorin/ws_ros/install/imu_complementary_filter:/opt/ros/jazzy/opt/gz_math_vendor:/opt/ros/jazzy/opt/gz_utils_vendor:/opt/ros/jazzy/opt/gz_cmake_vendor:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com LD_LIBRARY_PATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib:/home/lorin/ws_ros/install/rviz_imu_plugin/lib:/home/lorin/ws_ros/install/realsense2_camera/lib:/home/lorin/ws_ros/install/imu_filter_madgwick/lib:/home/lorin/ws_ros/install/imu_complementary_filter/lib:/opt/ros/jazzy/opt/rviz_ogre_vendor/lib:/opt/ros/jazzy/lib/x86_64-linux-gnu:/opt/ros/jazzy/opt/gz_math_vendor/lib:/opt/ros/jazzy/opt/gz_utils_vendor/lib:/opt/ros/jazzy/opt/gz_cmake_vendor/lib:/opt/ros/jazzy/lib:/usr/local/cuda-12.8/lib64 PYTHONPATH=/home/lorin/ws_ros/install/realsense2_camera_msgs/lib/python3.12/site-packages:/home/lorin/ws_ros/install/gaussian_splatting_interface/lib/python3.12/site-packages:/home/lorin/ws_ros/build/pose_estimator_python:/home/lorin/ws_ros/install/pose_estimator_python/lib/python3.12/site-packages:/home/lorin/ws_ros/build/gaussian_splatting_slam:/home/lorin/ws_ros/install/gaussian_splatting_slam/lib/python3.12/site-packages:/opt/ros/jazzy/lib/python3.12/site-packages /usr/bin/cmake --install /home/lorin/ws_ros/build/gaus_splat_slam_cpp
+[16.365s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaus_splat_slam_cpp' for CMake config files
+[16.365s] Level 1:colcon.colcon_core.shell:create_environment_hook('gaus_splat_slam_cpp', 'cmake_prefix_path')
+[16.365s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/hook/cmake_prefix_path.ps1'
+[16.366s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/hook/cmake_prefix_path.dsv'
+[16.366s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/hook/cmake_prefix_path.sh'
+[16.366s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/lib'
+[16.367s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/bin'
+[16.367s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/lib/pkgconfig/gaus_splat_slam_cpp.pc'
+[16.367s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/lib/python3.12/site-packages'
+[16.367s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/bin'
+[16.367s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/package.ps1'
+[16.368s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/package.dsv'
+[16.368s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/package.sh'
+[16.368s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/package.bash'
+[16.369s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/package.zsh'
+[16.369s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/colcon-core/packages/gaus_splat_slam_cpp)
+[16.369s] Level 1:colcon.colcon_core.environment:create_environment_scripts_only(gaus_splat_slam_cpp)
+[16.369s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaus_splat_slam_cpp' for CMake module files
+[16.370s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaus_splat_slam_cpp' for CMake config files
+[16.370s] Level 1:colcon.colcon_core.shell:create_environment_hook('gaus_splat_slam_cpp', 'cmake_prefix_path')
+[16.370s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/hook/cmake_prefix_path.ps1'
+[16.370s] INFO:colcon.colcon_core.shell:Creating environment descriptor '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/hook/cmake_prefix_path.dsv'
+[16.370s] INFO:colcon.colcon_core.shell:Creating environment hook '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/hook/cmake_prefix_path.sh'
+[16.371s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/lib'
+[16.371s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/bin'
+[16.371s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/lib/pkgconfig/gaus_splat_slam_cpp.pc'
+[16.371s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/lib/python3.12/site-packages'
+[16.371s] Level 1:colcon.colcon_core.environment:checking '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/bin'
+[16.372s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/package.ps1'
+[16.372s] INFO:colcon.colcon_core.shell:Creating package descriptor '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/package.dsv'
+[16.372s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/package.sh'
+[16.373s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/package.bash'
+[16.373s] INFO:colcon.colcon_core.shell:Creating package script '/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/package.zsh'
+[16.373s] Level 1:colcon.colcon_core.environment:create_file_with_runtime_dependencies(/home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/colcon-core/packages/gaus_splat_slam_cpp)
+[16.373s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:closing loop
+[16.374s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:loop closed
+[16.374s] DEBUG:colcon.colcon_parallel_executor.executor.parallel:run_until_complete finished with '0'
+[16.374s] DEBUG:colcon.colcon_core.event_reactor:joining thread
+[16.395s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.terminal_notifier': Not used on non-Darwin systems
+[16.395s] INFO:colcon.colcon_core.plugin_system:Skipping extension 'colcon_notification.desktop_notification.win32': Not used on non-Windows systems
+[16.395s] INFO:colcon.colcon_notification.desktop_notification:Sending desktop notification using 'notify2'
+[16.408s] DEBUG:colcon.colcon_core.event_reactor:joined thread
+[16.408s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lorin/ws_ros/install/local_setup.ps1'
+[16.409s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/lorin/ws_ros/install/_local_setup_util_ps1.py'
+[16.410s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lorin/ws_ros/install/setup.ps1'
+[16.411s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lorin/ws_ros/install/local_setup.sh'
+[16.412s] INFO:colcon.colcon_core.shell:Creating prefix util module '/home/lorin/ws_ros/install/_local_setup_util_sh.py'
+[16.412s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lorin/ws_ros/install/setup.sh'
+[16.413s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lorin/ws_ros/install/local_setup.bash'
+[16.414s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lorin/ws_ros/install/setup.bash'
+[16.415s] INFO:colcon.colcon_core.shell:Creating prefix script '/home/lorin/ws_ros/install/local_setup.zsh'
+[16.415s] INFO:colcon.colcon_core.shell:Creating prefix chain script '/home/lorin/ws_ros/install/setup.zsh'

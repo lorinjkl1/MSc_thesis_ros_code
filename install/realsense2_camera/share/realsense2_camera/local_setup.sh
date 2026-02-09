@@ -1,0 +1,1 @@
+/home/lorin/ws_ros/build/realsense2_camera/ament_cmake_environment_hooks/local_setup.sh

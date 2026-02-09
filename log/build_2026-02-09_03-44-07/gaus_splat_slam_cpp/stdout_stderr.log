@@ -1,0 +1,79 @@
+[  7%] [32mBuilding CXX object CMakeFiles/debug.dir/src/debug.cpp.o[0m
+[ 15%] [32mBuilding CXX object CMakeFiles/debug.dir/src/custom_kalman.cpp.o[0m
+[ 46%] Built target example_sub
+[ 46%] Built target example_pub
+[ 76%] [32mBuilding CXX object CMakeFiles/pose_estimator.dir/src/pose_estimator.cpp.o[0m
+[ 76%] [32mBuilding CXX object CMakeFiles/pose_estimator_TUM.dir/src/custom_kalman.cpp.o[0m
+[ 76%] [32mBuilding CXX object CMakeFiles/pose_estimator_TUM.dir/src/pose_estimator_TUM.cpp.o[0m
+[ 76%] [32mBuilding CXX object CMakeFiles/pose_estimator.dir/src/custom_kalman.cpp.o[0m
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In member function ‘[01m[Kvoid CustomKalman::[01;32m[Kmap_step[m[K(Eigen::Matrix<double, 7, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:61:70:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   61 | void CustomKalman::map_step(Eigen::Matrix<double, 7, 1> meas, [01;35m[Kdouble timestamp[m[K){
+      |                                                               [01;35m[K~~~~~~~^~~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In member function ‘[01m[Kvoid CustomKalman::[01;32m[Kmap_step[m[K(Eigen::Matrix<double, 7, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:61:70:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   61 | void CustomKalman::map_step(Eigen::Matrix<double, 7, 1> meas, [01;35m[Kdouble timestamp[m[K){
+      |                                                               [01;35m[K~~~~~~~^~~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In member function ‘[01m[Kvoid CustomKalman::[01;32m[Kmap_step[m[K(Eigen::Matrix<double, 7, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:61:70:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   61 | void CustomKalman::map_step(Eigen::Matrix<double, 7, 1> meas, [01;35m[Kdouble timestamp[m[K){
+      |                                                               [01;35m[K~~~~~~~^~~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 16, 1> CustomKalman::[01;32m[Kf[m[K(Eigen::Matrix<double, 16, 1>, Eigen::Matrix<double, 6, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:109:8:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kd_orient[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+  109 |   auto [01;35m[Kd_orient[m[K = orient * orient_new.conjugate();
+      |        [01;35m[K^~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 16, 1> CustomKalman::[01;32m[Kf[m[K(Eigen::Matrix<double, 16, 1>, Eigen::Matrix<double, 6, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:109:8:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kd_orient[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+  109 |   auto [01;35m[Kd_orient[m[K = orient * orient_new.conjugate();
+      |        [01;35m[K^~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 16, 1> CustomKalman::[01;32m[Kf[m[K(Eigen::Matrix<double, 16, 1>, Eigen::Matrix<double, 6, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:109:8:[m[K [01;35m[Kwarning: [m[Kvariable ‘[01m[Kd_orient[m[K’ set but not used [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-but-set-variable-Wunused-but-set-variable]8;;[m[K]
+  109 |   auto [01;35m[Kd_orient[m[K = orient * orient_new.conjugate();
+      |        [01;35m[K^~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 16, 16> CustomKalman::[01;32m[Kf_diff_ana[m[K(Eigen::Matrix<double, 16, 1>, Eigen::Matrix<double, 6, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:222:8:[m[K [01;31m[Kerror: [m[Kconflicting declaration ‘[01m[Kauto dq_dbg[m[K’
+  222 |   auto [01;31m[Kdq_dbg[m[K = -Q_right * ddq_dw;  // negative because bg subtracts from w_meas
+      |        [01;31m[K^~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:193:31:[m[K [01;36m[Knote: [m[Kprevious declaration as ‘[01m[KEigen::Matrix<double, 4, 3> dq_dbg[m[K’
+  193 |   Eigen::Matrix<double, 4, 3> [01;36m[Kdq_dbg[m[K = Eigen::Matrix<double, 4, 3>::Zero();
+      |                               [01;36m[K^~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 16, 16> CustomKalman::[01;32m[Kf_diff_ana[m[K(Eigen::Matrix<double, 16, 1>, Eigen::Matrix<double, 6, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:222:8:[m[K [01;31m[Kerror: [m[Kconflicting declaration ‘[01m[Kauto dq_dbg[m[K’
+  222 |   auto [01;31m[Kdq_dbg[m[K = -Q_right * ddq_dw;  // negative because bg subtracts from w_meas
+      |        [01;31m[K^~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:193:31:[m[K [01;36m[Knote: [m[Kprevious declaration as ‘[01m[KEigen::Matrix<double, 4, 3> dq_dbg[m[K’
+  193 |   Eigen::Matrix<double, 4, 3> [01;36m[Kdq_dbg[m[K = Eigen::Matrix<double, 4, 3>::Zero();
+      |                               [01;36m[K^~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 16, 16> CustomKalman::[01;32m[Kf_diff_ana[m[K(Eigen::Matrix<double, 16, 1>, Eigen::Matrix<double, 6, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:222:8:[m[K [01;31m[Kerror: [m[Kconflicting declaration ‘[01m[Kauto dq_dbg[m[K’
+  222 |   auto [01;31m[Kdq_dbg[m[K = -Q_right * ddq_dw;  // negative because bg subtracts from w_meas
+      |        [01;31m[K^~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:193:31:[m[K [01;36m[Knote: [m[Kprevious declaration as ‘[01m[KEigen::Matrix<double, 4, 3> dq_dbg[m[K’
+  193 |   Eigen::Matrix<double, 4, 3> [01;36m[Kdq_dbg[m[K = Eigen::Matrix<double, 4, 3>::Zero();
+      |                               [01;36m[K^~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 7, 16> CustomKalman::[01;32m[Kh_map_diff[m[K(Eigen::Matrix<double, 16, 1>)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:351:84:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kx[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  351 | Eigen::Matrix<double, 7, 16> CustomKalman::h_map_diff([01;35m[KEigen::Matrix<double, 16, 1> x[m[K){
+      |                                                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 7, 16> CustomKalman::[01;32m[Kh_map_diff[m[K(Eigen::Matrix<double, 16, 1>)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:351:84:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kx[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  351 | Eigen::Matrix<double, 7, 16> CustomKalman::h_map_diff([01;35m[KEigen::Matrix<double, 16, 1> x[m[K){
+      |                                                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In static member function ‘[01m[Kstatic Eigen::Matrix<double, 7, 16> CustomKalman::[01;32m[Kh_map_diff[m[K(Eigen::Matrix<double, 16, 1>)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:351:84:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kx[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+  351 | Eigen::Matrix<double, 7, 16> CustomKalman::h_map_diff([01;35m[KEigen::Matrix<double, 16, 1> x[m[K){
+      |                                                       [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator_TUM.cpp:[m[K In member function ‘[01m[Kvoid PoseEstimatorNode_TUM::[01;32m[Kpublish_sync[m[K()[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator_TUM.cpp:376:21:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Ksize_t[m[K’ {aka ‘[01m[Klong unsigned int[m[K’} [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  376 |     for(int i = 0; [01;35m[Ki<depth_raw_cv->image.total()[m[K ; i+=1){
+      |                    [01;35m[K~^~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pose_estimator_TUM.dir/build.make:90: CMakeFiles/pose_estimator_TUM.dir/src/custom_kalman.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/pose_estimator.dir/build.make:90: CMakeFiles/pose_estimator.dir/src/custom_kalman.cpp.o] Error 1
+gmake[2]: *** Waiting for unfinished jobs....
+gmake[2]: *** [CMakeFiles/debug.dir/build.make:90: CMakeFiles/debug.dir/src/custom_kalman.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:197: CMakeFiles/debug.dir/all] Error 2
+gmake[1]: *** Waiting for unfinished jobs....
+gmake[1]: *** [CMakeFiles/Makefile2:171: CMakeFiles/pose_estimator_TUM.dir/all] Error 2
+gmake[1]: *** [CMakeFiles/Makefile2:145: CMakeFiles/pose_estimator.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

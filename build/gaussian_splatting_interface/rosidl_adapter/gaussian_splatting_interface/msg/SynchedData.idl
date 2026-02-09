@@ -1,0 +1,30 @@
+// generated from rosidl_adapter/resource/msg.idl.em
+// with input from gaussian_splatting_interface/msg/SynchedData.msg
+// generated code does not contain a copyright notice
+
+#include "geometry_msgs/msg/Pose.idl"
+#include "std_msgs/msg/Header.idl"
+
+module gaussian_splatting_interface {
+  module msg {
+    typedef double double__9[9];
+    typedef double double__5[5];
+    struct SynchedData {
+      std_msgs::msg::Header header;
+
+      geometry_msgs::msg::Pose pose;
+
+      double__9 cam_matrix;
+
+      double__5 dist_coeffs;
+
+      uint32 height;
+
+      uint32 width;
+
+      sequence<uint8> image;
+
+      sequence<uint16> depth;
+    };
+  };
+};

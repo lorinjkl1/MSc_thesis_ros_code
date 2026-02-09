@@ -1,0 +1,13 @@
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:[m[K In member function ‘[01m[Kvoid PoseEstimatorNode::[01;32m[Kpreprocess_color[m[K(cv::Mat*)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:425:16:[m[K [01;31m[Kerror: [m[Kinvalid initialization of reference of type ‘[01m[Kcv::InputArray[m[K’ {aka ‘[01m[Kconst cv::_InputArray&[m[K’} from expression of type ‘[01m[Kcv::Mat*[m[K’
+  425 |   cv::cvtColor([01;31m[Kimage[m[K,copy,cv::COLOR_RGB2BGR);
+      |                [01;31m[K^~~~~[m[K
+In file included from [01m[K/usr/include/opencv4/opencv2/opencv.hpp:74[m[K,
+                 from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/pose_estimator.hpp:19[m[K,
+                 from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:2[m[K:
+[01m[K/usr/include/opencv4/opencv2/imgproc.hpp:3665:40:[m[K [01;36m[Knote: [m[Kin passing argument 1 of ‘[01m[Kvoid cv::[01;32m[KcvtColor[m[K(InputArray, OutputArray, int, int)[m[K’
+ 3665 | CV_EXPORTS_W void cvtColor( [01;36m[KInputArray src[m[K, OutputArray dst, int code, int dstCn = 0 );
+      |                             [01;36m[K~~~~~~~~~~~^~~[m[K
+gmake[2]: *** [CMakeFiles/pose_estimator.dir/build.make:76: CMakeFiles/pose_estimator.dir/src/pose_estimator.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/pose_estimator.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

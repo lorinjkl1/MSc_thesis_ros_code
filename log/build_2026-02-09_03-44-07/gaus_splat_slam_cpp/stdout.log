@@ -1,0 +1,8 @@
+[  7%] [32mBuilding CXX object CMakeFiles/debug.dir/src/debug.cpp.o[0m
+[ 15%] [32mBuilding CXX object CMakeFiles/debug.dir/src/custom_kalman.cpp.o[0m
+[ 46%] Built target example_sub
+[ 46%] Built target example_pub
+[ 76%] [32mBuilding CXX object CMakeFiles/pose_estimator.dir/src/pose_estimator.cpp.o[0m
+[ 76%] [32mBuilding CXX object CMakeFiles/pose_estimator_TUM.dir/src/custom_kalman.cpp.o[0m
+[ 76%] [32mBuilding CXX object CMakeFiles/pose_estimator_TUM.dir/src/pose_estimator_TUM.cpp.o[0m
+[ 76%] [32mBuilding CXX object CMakeFiles/pose_estimator.dir/src/custom_kalman.cpp.o[0m

@@ -1,0 +1,3 @@
+gmake[2]: *** [CMakeFiles/pose_estimator.dir/build.make:76: CMakeFiles/pose_estimator.dir/src/pose_estimator.cpp.o] Interrupt
+gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/pose_estimator.dir/all] Interrupt
+gmake: *** [Makefile:146: all] Interrupt

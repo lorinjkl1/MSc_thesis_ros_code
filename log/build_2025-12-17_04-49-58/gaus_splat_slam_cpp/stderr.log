@@ -1,0 +1,9 @@
+In file included from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/pose_estimator.hpp:34[m[K,
+                 from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:2[m[K:
+[01m[K/opt/ros/jazzy/include/compressed_image_transport/compressed_subscriber.hpp:41:10:[m[K [01;31m[Kfatal error: [m[Kimage_transport/simple_subscriber_plugin.hpp: No such file or directory
+   41 | #include [01;31m[K<image_transport/simple_subscriber_plugin.hpp>[m[K
+      |          [01;31m[K^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+compilation terminated.
+gmake[2]: *** [CMakeFiles/pose_estimator.dir/build.make:76: CMakeFiles/pose_estimator.dir/src/pose_estimator.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/pose_estimator.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

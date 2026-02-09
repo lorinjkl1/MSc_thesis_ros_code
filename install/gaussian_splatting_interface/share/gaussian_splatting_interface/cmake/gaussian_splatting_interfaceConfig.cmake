@@ -1,0 +1,1 @@
+/home/lorin/ws_ros/build/gaussian_splatting_interface/ament_cmake_core/gaussian_splatting_interfaceConfig.cmake

@@ -1,0 +1,1 @@
+/home/lorin/ws_ros/build/rviz_imu_plugin/ament_cmake_environment_hooks/local_setup.sh

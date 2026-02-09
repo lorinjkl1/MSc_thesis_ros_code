@@ -1,0 +1,1 @@
+/home/lorin/ws_ros/build/gaussian_splatting_interface/rosidl_generator_c/gaussian_splatting_interface/msg/rosidl_generator_c__visibility_control.h

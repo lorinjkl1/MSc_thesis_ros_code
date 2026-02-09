@@ -1,0 +1,15 @@
+/home/lorin/ws_ros/install/imu_tools/share/ament_index/resource_index/package_run_dependencies/imu_tools
+/home/lorin/ws_ros/install/imu_tools/share/ament_index/resource_index/parent_prefix_path/imu_tools
+/home/lorin/ws_ros/install/imu_tools/share/imu_tools/environment/ament_prefix_path.sh
+/home/lorin/ws_ros/install/imu_tools/share/imu_tools/environment/ament_prefix_path.dsv
+/home/lorin/ws_ros/install/imu_tools/share/imu_tools/environment/path.sh
+/home/lorin/ws_ros/install/imu_tools/share/imu_tools/environment/path.dsv
+/home/lorin/ws_ros/install/imu_tools/share/imu_tools/local_setup.bash
+/home/lorin/ws_ros/install/imu_tools/share/imu_tools/local_setup.sh
+/home/lorin/ws_ros/install/imu_tools/share/imu_tools/local_setup.zsh
+/home/lorin/ws_ros/install/imu_tools/share/imu_tools/local_setup.dsv
+/home/lorin/ws_ros/install/imu_tools/share/imu_tools/package.dsv
+/home/lorin/ws_ros/install/imu_tools/share/ament_index/resource_index/packages/imu_tools
+/home/lorin/ws_ros/install/imu_tools/share/imu_tools/cmake/imu_toolsConfig.cmake
+/home/lorin/ws_ros/install/imu_tools/share/imu_tools/cmake/imu_toolsConfig-version.cmake
+/home/lorin/ws_ros/install/imu_tools/share/imu_tools/package.xml

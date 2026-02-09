@@ -1,0 +1,10 @@
+In file included from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:2[m[K:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/pose_estimator.hpp:96:67:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Krclcpp::Subscription<sensor_msgs::msg::CameraInfo_<std::allocator<void> > >::SharedPtr PoseEstimatorNode::cam_info_sub[m[K’
+   96 |     rclcpp::Subscription<sensor_msgs::msg::CameraInfo>::SharedPtr [01;31m[Kcam_info_sub[m[K;
+      |                                                                   [01;31m[K^~~~~~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/pose_estimator.hpp:95:65:[m[K [01;36m[Knote: [m[Kprevious declaration ‘[01m[Krclcpp::Subscription<sensor_msgs::msg::CameraInfo_<std::allocator<void> > >::SharedPtr PoseEstimatorNode::cam_info_sub[m[K’
+   95 |   rclcpp::Subscription<sensor_msgs::msg::CameraInfo>::SharedPtr [01;36m[Kcam_info_sub[m[K;
+      |                                                                 [01;36m[K^~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pose_estimator.dir/build.make:76: CMakeFiles/pose_estimator.dir/src/pose_estimator.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/pose_estimator.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

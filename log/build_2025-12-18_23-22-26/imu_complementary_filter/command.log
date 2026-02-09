@@ -1,0 +1,1 @@
+Invoking command in '/home/lorin/ws_ros/build/imu_complementary_filter': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/imu_complementary_filter -- -j24 -l24

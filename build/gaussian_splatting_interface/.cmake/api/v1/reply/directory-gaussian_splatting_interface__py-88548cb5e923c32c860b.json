@@ -1,0 +1,14 @@
+{
+	"backtraceGraph" : 
+	{
+		"commands" : [],
+		"files" : [],
+		"nodes" : []
+	},
+	"installers" : [],
+	"paths" : 
+	{
+		"build" : "gaussian_splatting_interface__py",
+		"source" : "/home/lorin/ws_ros/build/gaussian_splatting_interface/gaussian_splatting_interface__py"
+	}
+}

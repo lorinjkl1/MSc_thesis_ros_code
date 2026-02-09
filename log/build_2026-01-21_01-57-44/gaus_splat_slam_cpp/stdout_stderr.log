@@ -1,0 +1,5 @@
+[ 23%] Built target debug
+[ 38%] Built target example_pub
+[ 53%] Built target example_sub
+[ 76%] Built target pose_estimator_TUM
+[ 84%] [32mBuilding CXX object CMakeFiles/pose_estimator.dir/src/pose_estimator.cpp.o[0m

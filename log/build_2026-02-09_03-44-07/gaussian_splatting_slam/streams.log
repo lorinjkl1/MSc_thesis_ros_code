@@ -1,0 +1,19 @@
+[0.568s] Invoking command in '/home/lorin/ws_ros/build/gaussian_splatting_slam': CONDA_PROMPT_MODIFIER=(gaussian_splatting) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lorin/ws_ros/build/gaussian_splatting_slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lorin/ws_ros/install/gaussian_splatting_slam/lib/python3.12/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lorin/ws_ros/build/gaussian_splatting_slam/build --no-deps symlink_data
+[0.778s] running develop
+[0.869s] running egg_info
+[0.878s] writing gaussian_splatting_slam.egg-info/PKG-INFO
+[0.878s] writing dependency_links to gaussian_splatting_slam.egg-info/dependency_links.txt
+[0.878s] writing entry points to gaussian_splatting_slam.egg-info/entry_points.txt
+[0.879s] writing requirements to gaussian_splatting_slam.egg-info/requires.txt
+[0.879s] writing top-level names to gaussian_splatting_slam.egg-info/top_level.txt
+[0.896s] reading manifest file 'gaussian_splatting_slam.egg-info/SOURCES.txt'
+[0.897s] writing manifest file 'gaussian_splatting_slam.egg-info/SOURCES.txt'
+[0.907s] running build_ext
+[0.907s] Creating /home/lorin/ws_ros/install/gaussian_splatting_slam/lib/python3.12/site-packages/gaussian-splatting-slam.egg-link (link to .)
+[0.907s] Installing accel_calib_node script to /home/lorin/ws_ros/install/gaussian_splatting_slam/lib/gaussian_splatting_slam
+[0.907s] Installing custom_msg_visualiser script to /home/lorin/ws_ros/install/gaussian_splatting_slam/lib/gaussian_splatting_slam
+[0.907s] Installing pose_estimator script to /home/lorin/ws_ros/install/gaussian_splatting_slam/lib/gaussian_splatting_slam
+[0.908s] 
+[0.908s] Installed /home/lorin/ws_ros/build/gaussian_splatting_slam
+[0.908s] running symlink_data
+[0.948s] Invoked command in '/home/lorin/ws_ros/build/gaussian_splatting_slam' returned '0': CONDA_PROMPT_MODIFIER=(gaussian_splatting) DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lorin/ws_ros/build/gaussian_splatting_slam/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lorin/ws_ros/install/gaussian_splatting_slam/lib/python3.12/site-packages: /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lorin/ws_ros/build/gaussian_splatting_slam/build --no-deps symlink_data

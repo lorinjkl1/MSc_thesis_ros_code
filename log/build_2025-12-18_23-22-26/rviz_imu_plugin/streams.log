@@ -1,0 +1,4 @@
+[0.021s] Invoking command in '/home/lorin/ws_ros/build/rviz_imu_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/rviz_imu_plugin -- -j24 -l24
+[0.271s] [  0%] Built target rviz_imu_plugin_autogen_timestamp_deps
+[0.271s] [ 10%] Built target rviz_imu_plugin_autogen
+[0.271s] [100%] Built target rviz_imu_plugin

@@ -1,0 +1,242 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-b1312dad7f1b8c8165aa.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				},
+				{
+					"build" : "gaussian_splatting_interface__py",
+					"jsonFile" : "directory-gaussian_splatting_interface__py-88548cb5e923c32c860b.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.20"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "/home/lorin/ws_ros/build/gaussian_splatting_interface/gaussian_splatting_interface__py",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "gaussian_splatting_interface",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9,
+						10,
+						11,
+						12,
+						13,
+						14,
+						15,
+						16,
+						17,
+						18
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_build_gaussian_splatting_interface_egg::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_build_gaussian_splatting_interface_egg-8a60b3ae36fd36ab90ab.json",
+					"name" : "ament_cmake_python_build_gaussian_splatting_interface_egg",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ament_cmake_python_symlink_gaussian_splatting_interface::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ament_cmake_python_symlink_gaussian_splatting_interface-ee774bcf8955be23ed3f.json",
+					"name" : "ament_cmake_python_symlink_gaussian_splatting_interface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gaussian_splatting_interface::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gaussian_splatting_interface-e5a7698297b024d9a588.json",
+					"name" : "gaussian_splatting_interface",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gaussian_splatting_interface__cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gaussian_splatting_interface__cpp-8e3981d3172fb4325314.json",
+					"name" : "gaussian_splatting_interface__cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "gaussian_splatting_interface__py::@9dc155c939ca1c76816d",
+					"jsonFile" : "target-gaussian_splatting_interface__py-6382eac113f6a6ef8483.json",
+					"name" : "gaussian_splatting_interface__py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gaussian_splatting_interface__rosidl_generator_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gaussian_splatting_interface__rosidl_generator_c-c63db176825fd22db45a.json",
+					"name" : "gaussian_splatting_interface__rosidl_generator_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gaussian_splatting_interface__rosidl_generator_py::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gaussian_splatting_interface__rosidl_generator_py-263aa0d8b1ca4913cf6e.json",
+					"name" : "gaussian_splatting_interface__rosidl_generator_py",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gaussian_splatting_interface__rosidl_generator_type_description::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gaussian_splatting_interface__rosidl_generator_type_description-7c89f9bd2b47c2bd18f7.json",
+					"name" : "gaussian_splatting_interface__rosidl_generator_type_description",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gaussian_splatting_interface__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gaussian_splatting_interface__rosidl_typesupport_c-9441edcff5c7ea03aba4.json",
+					"name" : "gaussian_splatting_interface__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gaussian_splatting_interface__rosidl_typesupport_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gaussian_splatting_interface__rosidl_typesupport_cpp-d446b50959e392196be1.json",
+					"name" : "gaussian_splatting_interface__rosidl_typesupport_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gaussian_splatting_interface__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gaussian_splatting_interface__rosidl_typesupport_fastrtps_c-e40ce15e630102c21299.json",
+					"name" : "gaussian_splatting_interface__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gaussian_splatting_interface__rosidl_typesupport_fastrtps_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gaussian_splatting_interface__rosidl_typesupport_fastrtps_cpp-bd805ed75b34b119c791.json",
+					"name" : "gaussian_splatting_interface__rosidl_typesupport_fastrtps_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gaussian_splatting_interface__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gaussian_splatting_interface__rosidl_typesupport_introspection_c-b0697a1eac52e9016f39.json",
+					"name" : "gaussian_splatting_interface__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gaussian_splatting_interface__rosidl_typesupport_introspection_cpp::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gaussian_splatting_interface__rosidl_typesupport_introspection_cpp-f17180b88b25aa976695.json",
+					"name" : "gaussian_splatting_interface__rosidl_typesupport_introspection_cpp",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gaussian_splatting_interface_s__rosidl_typesupport_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gaussian_splatting_interface_s__rosidl_typesupport_c-7c6b17b431528010df8b.json",
+					"name" : "gaussian_splatting_interface_s__rosidl_typesupport_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gaussian_splatting_interface_s__rosidl_typesupport_fastrtps_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gaussian_splatting_interface_s__rosidl_typesupport_fastrtps_c-1bc5d2e820d06e10e06e.json",
+					"name" : "gaussian_splatting_interface_s__rosidl_typesupport_fastrtps_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gaussian_splatting_interface_s__rosidl_typesupport_introspection_c::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gaussian_splatting_interface_s__rosidl_typesupport_introspection_c-99f70b080f9d9227031f.json",
+					"name" : "gaussian_splatting_interface_s__rosidl_typesupport_introspection_c",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gaussian_splatting_interface_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gaussian_splatting_interface_uninstall-41dd5e749efc1dd95b93.json",
+					"name" : "gaussian_splatting_interface_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-84811bc0e0119ea83e49.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/lorin/ws_ros/build/gaussian_splatting_interface",
+		"source" : "/home/lorin/ws_ros/src/gaussian_splatting_interface"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

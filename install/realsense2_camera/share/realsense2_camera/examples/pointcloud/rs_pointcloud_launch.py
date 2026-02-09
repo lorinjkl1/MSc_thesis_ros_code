@@ -1,0 +1,1 @@
+/home/lorin/ws_ros/src/realsense-ros/realsense2_camera/examples/pointcloud/rs_pointcloud_launch.py

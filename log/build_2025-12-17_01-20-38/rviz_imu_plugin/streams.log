@@ -1,0 +1,103 @@
+[0.018s] Invoking command in '/home/lorin/ws_ros/build/rviz_imu_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/lorin/ws_ros/src/imu_tools/rviz_imu_plugin -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lorin/ws_ros/install/rviz_imu_plugin
+[0.208s] -- The C compiler identification is GNU 13.3.0
+[0.208s] -- The CXX compiler identification is GNU 13.3.0
+[0.208s] -- Detecting C compiler ABI info
+[0.208s] -- Detecting C compiler ABI info - done
+[0.208s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.208s] -- Detecting C compile features
+[0.208s] -- Detecting C compile features - done
+[0.208s] -- Detecting CXX compiler ABI info
+[0.278s] -- Detecting CXX compiler ABI info - done
+[0.287s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.287s] -- Detecting CXX compile features
+[0.288s] -- Detecting CXX compile features - done
+[0.290s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.413s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.483s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.509s] -- Found message_filters: 4.11.9 (/opt/ros/jazzy/share/message_filters/cmake)
+[0.542s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.552s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.565s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.579s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.643s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.645s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.712s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.731s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.754s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.850s] -- Found rviz_common: 14.1.17 (/opt/ros/jazzy/share/rviz_common/cmake)
+[0.880s] -- Setting OGRE_DIR to: '/opt/ros/jazzy/share/rviz_ogre_vendor/cmake/../../../opt/rviz_ogre_vendor/lib/OGRE/cmake'
+[0.881s] -- Found OGRE
+[0.881s] --   static     : OFF
+[0.881s] --   components : MeshLodGenerator;Overlay;Paging;Property;RTShaderSystem;Terrain;Volume
+[0.881s] --   plugins    : Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[0.881s] --   media      : /opt/ros/jazzy/opt/rviz_ogre_vendor/share/OGRE/Media
+[0.881s] -- OGRE_LIBRARIES: OgreMeshLodGenerator;OgreOverlay;OgrePaging;OgreProperty;OgreRTShaderSystem;OgreTerrain;OgreVolume;OgreMain
+[0.881s] -- OGRE_LIBRARY_DIRS: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib
+[0.882s] -- OGRE_PLUGINS: Plugin_BSPSceneManager;Plugin_OctreeSceneManager;Plugin_PCZSceneManager;Plugin_ParticleFX;RenderSystem_GL;RenderSystem_GL3Plus;Codec_STBI
+[0.882s] -- OGRE_PLUGIN_DIR: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/OGRE
+[0.882s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_RELEASE: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[0.882s] -- rviz_ogre_vendor::OgreOverlay for IMPORTED_LOCATION_DEBUG: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreOverlay.so
+[0.882s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_RELEASE: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[0.882s] -- rviz_ogre_vendor::OgreMain for IMPORTED_LOCATION_DEBUG: /opt/ros/jazzy/opt/rviz_ogre_vendor/lib/libOgreMain.so
+[0.912s] -- Found ZLIB: /usr/lib/x86_64-linux-gnu/libz.so (found version "1.3")  
+[0.923s] -- Found OpenGL: /usr/lib/x86_64-linux-gnu/libOpenGL.so   
+[1.067s] -- Found X11: /usr/include   
+[1.067s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so
+[1.139s] -- Looking for XOpenDisplay in /usr/lib/x86_64-linux-gnu/libX11.so;/usr/lib/x86_64-linux-gnu/libXext.so - found
+[1.139s] -- Looking for gethostbyname
+[1.209s] -- Looking for gethostbyname - found
+[1.209s] -- Looking for connect
+[1.278s] -- Looking for connect - found
+[1.278s] -- Looking for remove
+[1.352s] -- Looking for remove - found
+[1.353s] -- Looking for shmat
+[1.427s] -- Looking for shmat - found
+[1.427s] -- Looking for IceConnectionNumber in ICE
+[1.500s] -- Looking for IceConnectionNumber in ICE - found
+[1.673s] -- Setting yaml-cpp_DIR to: '/opt/ros/jazzy/share/yaml_cpp_vendor/cmake/../../../opt/yaml_cpp_vendor/share/cmake/yaml-cpp'
+[1.775s] -- Configuring done (1.8s)
+[1.803s] -- Generating done (0.0s)
+[1.808s] -- Build files have been written to: /home/lorin/ws_ros/build/rviz_imu_plugin
+[1.826s] Invoked command in '/home/lorin/ws_ros/build/rviz_imu_plugin' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/lorin/ws_ros/src/imu_tools/rviz_imu_plugin -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lorin/ws_ros/install/rviz_imu_plugin
+[1.827s] Invoking command in '/home/lorin/ws_ros/build/rviz_imu_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/rviz_imu_plugin -- -j24 -l24
+[1.878s] [  0%] Built target rviz_imu_plugin_autogen_timestamp_deps
+[1.897s] [ 10%] [34m[1mAutomatic MOC for target rviz_imu_plugin[0m
+[2.331s] [ 10%] Built target rviz_imu_plugin_autogen
+[2.362s] [ 30%] [32mBuilding CXX object CMakeFiles/rviz_imu_plugin.dir/src/imu_display.cpp.o[0m
+[2.362s] [ 30%] [32mBuilding CXX object CMakeFiles/rviz_imu_plugin.dir/src/imu_orientation_visual.cpp.o[0m
+[2.362s] [ 50%] [32mBuilding CXX object CMakeFiles/rviz_imu_plugin.dir/rviz_imu_plugin_autogen/mocs_compilation.cpp.o[0m
+[2.362s] [ 50%] [32mBuilding CXX object CMakeFiles/rviz_imu_plugin.dir/src/mag_visual.cpp.o[0m
+[2.362s] [ 60%] [32mBuilding CXX object CMakeFiles/rviz_imu_plugin.dir/src/imu_axes_visual.cpp.o[0m
+[2.362s] [ 70%] [32mBuilding CXX object CMakeFiles/rviz_imu_plugin.dir/src/imu_acc_visual.cpp.o[0m
+[2.362s] [ 80%] [32mBuilding CXX object CMakeFiles/rviz_imu_plugin.dir/src/mag_display.cpp.o[0m
+[16.282s] [ 90%] [32m[1mLinking CXX shared library librviz_imu_plugin.so[0m
+[20.174s] [100%] Built target rviz_imu_plugin
+[20.212s] Invoked command in '/home/lorin/ws_ros/build/rviz_imu_plugin' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/rviz_imu_plugin -- -j24 -l24
+[20.214s] Invoking command in '/home/lorin/ws_ros/build/rviz_imu_plugin': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lorin/ws_ros/build/rviz_imu_plugin
+[20.235s] -- Install configuration: ""
+[20.239s] -- Execute custom install script
+[20.240s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin//plugin_description.xml
+[20.268s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/environment/library_path.sh
+[20.293s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/environment/library_path.dsv
+[20.317s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/ament_index/resource_index/package_run_dependencies/rviz_imu_plugin
+[20.346s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/ament_index/resource_index/parent_prefix_path/rviz_imu_plugin
+[20.375s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/environment/ament_prefix_path.sh
+[20.400s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/environment/ament_prefix_path.dsv
+[20.428s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/environment/path.sh
+[20.454s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/environment/path.dsv
+[20.482s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/local_setup.bash
+[20.512s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/local_setup.sh
+[20.546s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/local_setup.zsh
+[20.569s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/local_setup.dsv
+[20.596s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/package.dsv
+[20.627s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/ament_index/resource_index/packages/rviz_imu_plugin
+[20.650s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/ament_index/resource_index/rviz_common__pluginlib__plugin/rviz_imu_plugin
+[20.673s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/cmake/ament_cmake_export_include_directories-extras.cmake
+[20.688s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/cmake/ament_cmake_export_libraries-extras.cmake
+[20.703s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/cmake/ament_cmake_export_dependencies-extras.cmake
+[20.718s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/cmake/rviz_imu_pluginConfig.cmake
+[20.732s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/cmake/rviz_imu_pluginConfig-version.cmake
+[20.751s] -- Symlinking: /home/lorin/ws_ros/install/rviz_imu_plugin/share/rviz_imu_plugin/package.xml
+[20.761s] -- Installing: /home/lorin/ws_ros/install/rviz_imu_plugin/lib/librviz_imu_plugin.so
+[20.771s] -- Set non-toolchain portion of runtime path of "/home/lorin/ws_ros/install/rviz_imu_plugin/lib/librviz_imu_plugin.so" to ""
+[20.775s] Invoked command in '/home/lorin/ws_ros/build/rviz_imu_plugin' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lorin/ws_ros/build/rviz_imu_plugin

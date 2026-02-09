@@ -1,0 +1,12 @@
+In file included from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/logging.hpp:24[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/copy_all_parameter_values.hpp:27[m[K,
+                 from [01m[K/opt/ros/jazzy/include/rclcpp/rclcpp/rclcpp.hpp:171[m[K,
+                 from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/pose_estimator.hpp:24[m[K,
+                 from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:2[m[K:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:[m[K In member function ‘[01m[Kvoid PoseEstimatorNode::[01;32m[Kpublish_sync[m[K()[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:382:36:[m[K [01;35m[Kwarning: [m[KISO C++11 does not support the ‘[01m[K%b[m[K’ gnu_printf format [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wformat=-Wformat=]8;;[m[K]
+  382 |    RCLCPP_INFO(this->get_logger(), [01;35m[K"continuous : %b"[m[K, depth_raw_cv->image.isContinuous());
+      |                                    [01;35m[K^~~~~~~~~~~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:382:51:[m[K [01;36m[Knote: [m[Kformat string is defined here
+  382 |    RCLCPP_INFO(this->get_logger(), "continuous : %[01;36m[Kb[m[K", depth_raw_cv->image.isContinuous());
+      |                                                   [01;36m[K^[m[K

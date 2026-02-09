@@ -1,0 +1,1 @@
+/home/lorin/ws_ros/build/gaussian_splatting_interface/rosidl_typesupport_introspection_c/gaussian_splatting_interface/msg/detail/synched_data__rosidl_typesupport_introspection_c.h

@@ -1,0 +1,7 @@
+[0.022s] Invoking command in '/home/lorin/ws_ros/build/imu_filter_madgwick': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/imu_filter_madgwick -- -j24 -l24
+[0.272s] [ 14%] Built target gtest_main
+[0.272s] [ 28%] Built target gtest
+[0.273s] [ 57%] Built target imu_filter_madgwick
+[0.273s] [ 78%] Built target stateless_orientation_test
+[0.273s] [ 85%] Built target madgwick_test
+[0.273s] [100%] Built target imu_filter_madgwick_node

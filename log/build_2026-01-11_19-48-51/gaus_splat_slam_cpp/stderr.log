@@ -1,0 +1,10 @@
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:[m[K In member function ‘[01m[Kvoid PoseEstimatorNode::[01;32m[Kmap_cb[m[K(geometry_msgs::msg::PoseStamped_<std::allocator<void> >::UniquePtr)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:403:10:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kdouble timestamp[m[K’
+  403 |   double [01;31m[Ktimestamp[m[K = double(msg->header.stamp.sec) + double(msg->header.stamp.nanosec) / 1000000000;
+      |          [01;31m[K^~~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:364:10:[m[K [01;36m[Knote: [m[K‘[01m[Kdouble timestamp[m[K’ previously declared here
+  364 |   double [01;36m[Ktimestamp[m[K = double(msg->header.stamp.sec - start_secs) + double(msg->header.stamp.nanosec) / 1000000000;
+      |          [01;36m[K^~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pose_estimator.dir/build.make:76: CMakeFiles/pose_estimator.dir/src/pose_estimator.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/pose_estimator.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

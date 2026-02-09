@@ -1,0 +1,9 @@
+source;share/gaussian_splatting_slam/hook/pythonpath.ps1
+source;share/gaussian_splatting_slam/hook/pythonpath.dsv
+source;share/gaussian_splatting_slam/hook/pythonpath.sh
+source;share/gaussian_splatting_slam/hook/ament_prefix_path.ps1
+source;share/gaussian_splatting_slam/hook/ament_prefix_path.dsv
+source;share/gaussian_splatting_slam/hook/ament_prefix_path.sh
+source;../../build/gaussian_splatting_slam/share/gaussian_splatting_slam/hook/pythonpath_develop.ps1
+source;../../build/gaussian_splatting_slam/share/gaussian_splatting_slam/hook/pythonpath_develop.dsv
+source;../../build/gaussian_splatting_slam/share/gaussian_splatting_slam/hook/pythonpath_develop.sh

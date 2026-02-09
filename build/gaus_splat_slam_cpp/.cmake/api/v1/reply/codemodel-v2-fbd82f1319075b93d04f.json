@@ -1,0 +1,115 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-b48fd48ff26729ae84e8.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.15"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "gaus_splat_slam_cpp",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "debug::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-debug-378eca82adbac02e5755.json",
+					"name" : "debug",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "example_pub::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-example_pub-a996d0ad682d7fa5659b.json",
+					"name" : "example_pub",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "example_sub::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-example_sub-3c97980f37c574214bfa.json",
+					"name" : "example_sub",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gaus_splat_slam_cpp_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gaus_splat_slam_cpp_uninstall-14f0c9892b3ef3db930b.json",
+					"name" : "gaus_splat_slam_cpp_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pose_estimator::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pose_estimator-fc38f2cf3a8de9fea37a.json",
+					"name" : "pose_estimator",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "pose_estimator_TUM::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-pose_estimator_TUM-ea29396bccb57beaafc7.json",
+					"name" : "pose_estimator_TUM",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-58aa221cc05402df98db.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/lorin/ws_ros/build/gaus_splat_slam_cpp",
+		"source" : "/home/lorin/ws_ros/src/gaus_splat_slam_cpp"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 6
+	}
+}

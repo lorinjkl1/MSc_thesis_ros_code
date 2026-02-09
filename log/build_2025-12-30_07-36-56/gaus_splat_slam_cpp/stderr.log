@@ -1,0 +1,11 @@
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:[m[K In constructor ‘[01m[KPoseEstimatorNode::[01;32m[KPoseEstimatorNode[m[K()[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:7:3:[m[K [01;31m[Kerror: [m[Kclass ‘[01m[KPoseEstimatorNode[m[K’ does not have any field named ‘[01m[Klowpass_filter[m[K’
+    7 |   [01;31m[Klowpass_filter[m[K(Eigen::Matrix<double, 6, 1>::Zero()),
+      |   [01;31m[K^~~~~~~~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:[m[K In member function ‘[01m[Kvoid PoseEstimatorNode::[01;32m[Kimu_cb[m[K(sensor_msgs::msg::Imu_<std::allocator<void> >::UniquePtr)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:126:3:[m[K [01;31m[Kerror: [m[K‘[01m[Klowpass_filter[m[K’ was not declared in this scope
+  126 |   [01;31m[Klowpass_filter[m[K = 0.5*meas + 0.5*lowpass_filter;
+      |   [01;31m[K^~~~~~~~~~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pose_estimator.dir/build.make:76: CMakeFiles/pose_estimator.dir/src/pose_estimator.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/pose_estimator.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

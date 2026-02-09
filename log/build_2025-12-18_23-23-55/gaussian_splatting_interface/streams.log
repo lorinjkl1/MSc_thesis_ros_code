@@ -1,0 +1,24 @@
+[0.024s] Invoking command in '/home/lorin/ws_ros/build/gaussian_splatting_interface': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/gaussian_splatting_interface -- -j24 -l24
+[0.263s] [  2%] Built target gaussian_splatting_interface__rosidl_generator_type_description
+[0.264s] [  2%] Built target ament_cmake_python_symlink_gaussian_splatting_interface
+[0.264s] [  5%] Built target gaussian_splatting_interface__cpp
+[0.264s] [ 20%] Built target gaussian_splatting_interface__rosidl_generator_c
+[0.264s] [ 29%] Built target gaussian_splatting_interface__rosidl_typesupport_fastrtps_cpp
+[0.264s] [ 38%] Built target gaussian_splatting_interface__rosidl_typesupport_cpp
+[0.264s] [ 47%] Built target gaussian_splatting_interface__rosidl_typesupport_fastrtps_c
+[0.264s] [ 55%] Built target gaussian_splatting_interface__rosidl_typesupport_introspection_c
+[0.264s] [ 64%] Built target gaussian_splatting_interface__rosidl_typesupport_c
+[0.264s] [ 73%] Built target gaussian_splatting_interface__rosidl_typesupport_introspection_cpp
+[0.264s] [ 73%] Built target gaussian_splatting_interface
+[0.265s] [ 76%] Built target gaussian_splatting_interface__py
+[0.265s] [ 82%] Built target gaussian_splatting_interface__rosidl_generator_py
+[0.265s] [100%] Built target gaussian_splatting_interface_s__rosidl_typesupport_fastrtps_c
+[0.265s] [100%] Built target gaussian_splatting_interface_s__rosidl_typesupport_c
+[0.265s] [100%] Built target gaussian_splatting_interface_s__rosidl_typesupport_introspection_c
+[0.265s] running egg_info
+[0.273s] writing gaussian_splatting_interface.egg-info/PKG-INFO
+[0.273s] writing dependency_links to gaussian_splatting_interface.egg-info/dependency_links.txt
+[0.273s] writing top-level names to gaussian_splatting_interface.egg-info/top_level.txt
+[0.318s] reading manifest file 'gaussian_splatting_interface.egg-info/SOURCES.txt'
+[0.318s] writing manifest file 'gaussian_splatting_interface.egg-info/SOURCES.txt'
+[0.347s] [100%] Built target ament_cmake_python_build_gaussian_splatting_interface_egg

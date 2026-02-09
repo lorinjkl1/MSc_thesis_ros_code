@@ -1,0 +1,63 @@
+[ 20%] Built target example_pub
+[ 40%] Built target example_sub
+[ 50%] [32mBuilding CXX object CMakeFiles/debug.dir/src/custom_kalman.cpp.o[0m
+[ 60%] [32mBuilding CXX object CMakeFiles/pose_estimator.dir/src/custom_kalman.cpp.o[0m
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In member function ‘[01m[Kvoid CustomKalman::[01;32m[Kmap_step[m[K(Eigen::Matrix<double, 7, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:66:70:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   66 | void CustomKalman::map_step(Eigen::Matrix<double, 7, 1> meas, [01;35m[Kdouble timestamp[m[K){
+      |                                                               [01;35m[K~~~~~~~^~~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:[m[K In member function ‘[01m[Kvoid CustomKalman::[01;32m[Kmap_step[m[K(Eigen::Matrix<double, 7, 1>, double)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:66:70:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Ktimestamp[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   66 | void CustomKalman::map_step(Eigen::Matrix<double, 7, 1> meas, [01;35m[Kdouble timestamp[m[K){
+      |                                                               [01;35m[K~~~~~~~^~~~~~~~~[m[K
+In file included from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/custom_kalman.hpp:12[m[K,
+                 from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:2[m[K:
+/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/unscented_kalman.hpp: In instantiation of ‘[01m[Kvoid UnscentedKalman<x_size, u_size>::[01;32m[Kkalman_step[m[K(Eigen::Matrix<double, u_size, 1>, Eigen::Matrix<double, v_size, 1>, Eigen::Matrix<double, v_size, v_size>, Eigen::Matrix<double, v_size, 1> (*)(Eigen::Matrix<double, x_size, 1>), Eigen::Matrix<double, v_size, x_size> (*)(Eigen::Matrix<double, x_size, 1>), double) [35m[K[with unsigned int v_size = 3; unsigned int x_size = 16; unsigned int u_size = 6][m[K[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:62:25:[m[K   required from here
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/unscented_kalman.hpp:70:61:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kh_diff[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   70 |                     [01;35m[KEigen::Matrix<double, v_size, x_size> (*h_diff)(Eigen::Matrix<double, x_size, 1> x)[m[K,
+      |                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+In file included from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/custom_kalman.hpp:12[m[K,
+                 from [01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:2[m[K:
+/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/unscented_kalman.hpp: In instantiation of ‘[01m[Kvoid UnscentedKalman<x_size, u_size>::[01;32m[Kkalman_step[m[K(Eigen::Matrix<double, u_size, 1>, Eigen::Matrix<double, v_size, 1>, Eigen::Matrix<double, v_size, v_size>, Eigen::Matrix<double, v_size, 1> (*)(Eigen::Matrix<double, x_size, 1>), Eigen::Matrix<double, v_size, x_size> (*)(Eigen::Matrix<double, x_size, 1>), double) [35m[K[with unsigned int v_size = 3; unsigned int x_size = 16; unsigned int u_size = 6][m[K[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:62:25:[m[K   required from here
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/unscented_kalman.hpp:70:61:[m[K [01;35m[Kwarning: [m[Kunused parameter ‘[01m[Kh_diff[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wunused-parameter-Wunused-parameter]8;;[m[K]
+   70 |                     [01;35m[KEigen::Matrix<double, v_size, x_size> (*h_diff)(Eigen::Matrix<double, x_size, 1> x)[m[K,
+      |                     [01;35m[K~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[m[K
+/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/unscented_kalman.hpp: In instantiation of ‘[01m[KEigen::Matrix<double, x_size, UnscentedKalman<x_size, u_size>::sigma_count> UnscentedKalman<x_size, u_size>::[01;32m[Kgenerate_sigma_points[m[K(const Eigen::Matrix<double, x_size, x_size>&, const Eigen::Matrix<double, x_size, 1>&) [35m[K[with unsigned int x_size = 16; unsigned int u_size = 6][m[K[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/unscented_kalman.hpp:184:18:[m[K   required from ‘[01m[Kvoid UnscentedKalman<x_size, u_size>::[01;32m[Kupdate_step[m[K(Eigen::Matrix<double, v_size, 1>, Eigen::Matrix<double, v_size, v_size>, Eigen::Matrix<double, v_size, 1> (*)(Eigen::Matrix<double, x_size, 1>)) [35m[K[with unsigned int v_size = 7; unsigned int x_size = 16; unsigned int u_size = 6][m[K[m[K’
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:74:25:[m[K   required from here
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/unscented_kalman.hpp:116:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kunsigned int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  116 |       for (int i = 0; [01;35m[Ki < x_size[m[K; ++i) {
+      |                       [01;35m[K~~^~~~~~~~[m[K
+/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/unscented_kalman.hpp: In instantiation of ‘[01m[KEigen::Matrix<double, x_size, UnscentedKalman<x_size, u_size>::sigma_count> UnscentedKalman<x_size, u_size>::[01;32m[Kgenerate_sigma_points[m[K(const Eigen::Matrix<double, x_size, x_size>&, const Eigen::Matrix<double, x_size, 1>&) [35m[K[with unsigned int x_size = 16; unsigned int u_size = 6][m[K[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/unscented_kalman.hpp:184:18:[m[K   required from ‘[01m[Kvoid UnscentedKalman<x_size, u_size>::[01;32m[Kupdate_step[m[K(Eigen::Matrix<double, v_size, 1>, Eigen::Matrix<double, v_size, v_size>, Eigen::Matrix<double, v_size, 1> (*)(Eigen::Matrix<double, x_size, 1>)) [35m[K[with unsigned int v_size = 7; unsigned int x_size = 16; unsigned int u_size = 6][m[K[m[K’
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/custom_kalman.cpp:74:25:[m[K   required from here
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/include/gaus_splat_slam_cpp/unscented_kalman.hpp:116:25:[m[K [01;35m[Kwarning: [m[Kcomparison of integer expressions of different signedness: ‘[01m[Kint[m[K’ and ‘[01m[Kunsigned int[m[K’ [[01;35m[K]8;;https://gcc.gnu.org/onlinedocs/gcc/Warning-Options.html#index-Wsign-compare-Wsign-compare]8;;[m[K]
+  116 |       for (int i = 0; [01;35m[Ki < x_size[m[K; ++i) {
+      |                       [01;35m[K~~^~~~~~~~[m[K
+[ 70%] [32m[1mLinking CXX executable pose_estimator[0m
+[ 80%] [32m[1mLinking CXX executable debug[0m
+[ 90%] Built target pose_estimator
+[100%] Built target debug
+-- Install configuration: ""
+-- Execute custom install script
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/lib/gaus_splat_slam_cpp/pose_estimator
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/lib/gaus_splat_slam_cpp/example_pub
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/lib/gaus_splat_slam_cpp/example_sub
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/lib/gaus_splat_slam_cpp/debug
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/ament_index/resource_index/package_run_dependencies/gaus_splat_slam_cpp
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/ament_index/resource_index/parent_prefix_path/gaus_splat_slam_cpp
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/environment/ament_prefix_path.sh
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/environment/ament_prefix_path.dsv
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/environment/path.sh
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/environment/path.dsv
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/local_setup.bash
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/local_setup.sh
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/local_setup.zsh
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/local_setup.dsv
+-- Symlinking: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/package.dsv
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/ament_index/resource_index/packages/gaus_splat_slam_cpp
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/cmake/gaus_splat_slam_cppConfig.cmake
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/cmake/gaus_splat_slam_cppConfig-version.cmake
+-- Up-to-date symlink: /home/lorin/ws_ros/install/gaus_splat_slam_cpp/share/gaus_splat_slam_cpp/package.xml

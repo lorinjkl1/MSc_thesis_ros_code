@@ -1,0 +1,20 @@
+[ 30%] Built target debug
+[ 50%] Built target example_sub
+[ 70%] Built target example_pub
+[ 80%] [32mBuilding CXX object CMakeFiles/pose_estimator.dir/src/pose_estimator.cpp.o[0m
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:[m[K In member function ‘[01m[Kvoid PoseEstimatorNode::[01;32m[Kpreprocess_depth[m[K(cv::Mat*)[m[K’:
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:427:12:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kuint32_t morph_size[m[K’
+  427 |   uint32_t [01;31m[Kmorph_size[m[K = 7;
+      |            [01;31m[K^~~~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:423:12:[m[K [01;36m[Knote: [m[K‘[01m[Kuint32_t morph_size[m[K’ previously declared here
+  423 |   uint32_t [01;36m[Kmorph_size[m[K = 11;
+      |            [01;36m[K^~~~~~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:428:11:[m[K [01;31m[Kerror: [m[Kredeclaration of ‘[01m[Kcv::Mat kernel[m[K’
+  428 |   cv::Mat [01;31m[Kkernel[m[K = cv::getStructuringElement(cv::MORPH_ELLIPSE,cv::Size(morph_size,morph_size),cv::Point(morph_size/2,morph_size/2));
+      |           [01;31m[K^~~~~~[m[K
+[01m[K/home/lorin/ws_ros/src/gaus_splat_slam_cpp/src/pose_estimator.cpp:424:11:[m[K [01;36m[Knote: [m[K‘[01m[Kcv::Mat kernel[m[K’ previously declared here
+  424 |   cv::Mat [01;36m[Kkernel[m[K = cv::getStructuringElement(cv::MORPH_ELLIPSE,cv::Size(morph_size,morph_size),cv::Point(morph_size/2,morph_size/2));
+      |           [01;36m[K^~~~~~[m[K
+gmake[2]: *** [CMakeFiles/pose_estimator.dir/build.make:76: CMakeFiles/pose_estimator.dir/src/pose_estimator.cpp.o] Error 1
+gmake[1]: *** [CMakeFiles/Makefile2:143: CMakeFiles/pose_estimator.dir/all] Error 2
+gmake: *** [Makefile:146: all] Error 2

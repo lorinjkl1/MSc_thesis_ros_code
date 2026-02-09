@@ -1,0 +1,4 @@
+[console_scripts]
+accel_calib_node = gaussian_splatting_slam.accel_calib_node:main
+custom_msg_visualiser = gaussian_splatting_slam.custom_msg_visualizer:main
+pose_estimator = gaussian_splatting_slam.pose_estimator:main

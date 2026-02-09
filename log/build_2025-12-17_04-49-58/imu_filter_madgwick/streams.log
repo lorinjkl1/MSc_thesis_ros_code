@@ -1,0 +1,89 @@
+[0.020s] Invoking command in '/home/lorin/ws_ros/build/imu_filter_madgwick': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/lorin/ws_ros/src/imu_tools/imu_filter_madgwick -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lorin/ws_ros/install/imu_filter_madgwick
+[0.218s] -- The C compiler identification is GNU 13.3.0
+[0.218s] -- The CXX compiler identification is GNU 13.3.0
+[0.218s] -- Detecting C compiler ABI info
+[0.218s] -- Detecting C compiler ABI info - done
+[0.218s] -- Check for working C compiler: /usr/bin/cc - skipped
+[0.218s] -- Detecting C compile features
+[0.218s] -- Detecting C compile features - done
+[0.218s] -- Detecting CXX compiler ABI info
+[0.295s] -- Detecting CXX compiler ABI info - done
+[0.303s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[0.303s] -- Detecting CXX compile features
+[0.304s] -- Detecting CXX compile features - done
+[0.306s] -- Found ament_cmake: 2.5.4 (/opt/ros/jazzy/share/ament_cmake/cmake)
+[0.435s] -- Found Python3: /usr/bin/python3 (found version "3.12.3") found components: Interpreter 
+[0.506s] -- Override CMake install command with custom implementation using symlinks instead of copying resources
+[0.532s] -- Found rclcpp: 28.1.13 (/opt/ros/jazzy/share/rclcpp/cmake)
+[0.566s] -- Found rosidl_generator_c: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_c/cmake)
+[0.578s] -- Found rosidl_generator_cpp: 4.6.6 (/opt/ros/jazzy/share/rosidl_generator_cpp/cmake)
+[0.592s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[0.608s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[0.675s] -- Found rmw_implementation_cmake: 7.3.2 (/opt/ros/jazzy/share/rmw_implementation_cmake/cmake)
+[0.678s] -- Found rmw_fastrtps_cpp: 8.4.3 (/opt/ros/jazzy/share/rmw_fastrtps_cpp/cmake)
+[0.746s] -- Found OpenSSL: /usr/lib/x86_64-linux-gnu/libcrypto.so (found version "3.0.13")  
+[0.766s] -- Found FastRTPS: /opt/ros/jazzy/include (Required is at least version "2.13") 
+[0.789s] -- Using RMW implementation 'rmw_fastrtps_cpp' as default
+[0.858s] -- Found rclcpp_components: 28.1.13 (/opt/ros/jazzy/share/rclcpp_components/cmake)
+[0.893s] -- Found std_msgs: 5.3.6 (/opt/ros/jazzy/share/std_msgs/cmake)
+[0.905s] -- Found geometry_msgs: 5.3.6 (/opt/ros/jazzy/share/geometry_msgs/cmake)
+[0.920s] -- Found tf2_geometry_msgs: 0.36.16 (/opt/ros/jazzy/share/tf2_geometry_msgs/cmake)
+[0.934s] -- Found eigen3_cmake_module: 0.3.0 (/opt/ros/jazzy/share/eigen3_cmake_module/cmake)
+[0.935s] -- Found Eigen3: TRUE (found version "3.4.0") 
+[0.935s] -- Ensuring Eigen3 include directory is part of orocos-kdl CMake target
+[1.025s] -- Found sensor_msgs: 5.3.6 (/opt/ros/jazzy/share/sensor_msgs/cmake)
+[1.052s] -- Found ament_cmake_gtest: 2.5.4 (/opt/ros/jazzy/share/ament_cmake_gtest/cmake)
+[1.055s] -- Found gtest sources under '/opt/ros/jazzy/src/gtest_vendor': C++ tests using 'Google Test' will be built
+[1.057s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[1.132s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[1.133s] -- Found Threads: TRUE  
+[1.222s] -- Configuring done (1.2s)
+[1.250s] -- Generating done (0.0s)
+[1.260s] -- Build files have been written to: /home/lorin/ws_ros/build/imu_filter_madgwick
+[1.277s] Invoked command in '/home/lorin/ws_ros/build/imu_filter_madgwick' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake /home/lorin/ws_ros/src/imu_tools/imu_filter_madgwick -DAMENT_CMAKE_SYMLINK_INSTALL=1 -DCMAKE_INSTALL_PREFIX=/home/lorin/ws_ros/install/imu_filter_madgwick
+[1.277s] Invoking command in '/home/lorin/ws_ros/build/imu_filter_madgwick': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/imu_filter_madgwick -- -j24 -l24
+[1.324s] [ 28%] Built target gtest_main
+[1.324s] [ 28%] Built target gtest
+[1.332s] [ 57%] Built target imu_filter_madgwick
+[1.351s] [ 85%] Built target madgwick_test
+[1.351s] [ 85%] Built target stateless_orientation_test
+[1.354s] [100%] Built target imu_filter_madgwick_node
+[1.364s] Invoked command in '/home/lorin/ws_ros/build/imu_filter_madgwick' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/imu_filter_madgwick -- -j24 -l24
+[1.365s] Invoking command in '/home/lorin/ws_ros/build/imu_filter_madgwick': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lorin/ws_ros/build/imu_filter_madgwick
+[1.371s] -- Install configuration: ""
+[1.371s] -- Execute custom install script
+[1.372s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/include/imu_filter_madgwick/base_node.hpp
+[1.372s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter.h
+[1.372s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/include/imu_filter_madgwick/imu_filter_ros.h
+[1.372s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/include/imu_filter_madgwick/stateless_orientation.h
+[1.372s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/include/imu_filter_madgwick/visibility_control.h
+[1.372s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/include/imu_filter_madgwick/world_frame.h
+[1.372s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/lib/imu_filter_madgwick/imu_filter_madgwick_node
+[1.372s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/launch/imu_filter.launch.py
+[1.372s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/launch/imu_filter_component.launch.py
+[1.373s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/config/imu_filter.yaml
+[1.373s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/environment/library_path.sh
+[1.373s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/environment/library_path.dsv
+[1.373s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/ament_index/resource_index/package_run_dependencies/imu_filter_madgwick
+[1.373s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/ament_index/resource_index/parent_prefix_path/imu_filter_madgwick
+[1.373s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/environment/ament_prefix_path.sh
+[1.373s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/environment/ament_prefix_path.dsv
+[1.373s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/environment/path.sh
+[1.373s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/environment/path.dsv
+[1.374s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/local_setup.bash
+[1.374s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/local_setup.sh
+[1.374s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/local_setup.zsh
+[1.374s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/local_setup.dsv
+[1.374s] -- Symlinking: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/package.dsv
+[1.381s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/ament_index/resource_index/packages/imu_filter_madgwick
+[1.381s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/ament_index/resource_index/rclcpp_components/imu_filter_madgwick
+[1.381s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/cmake/ament_cmake_export_include_directories-extras.cmake
+[1.381s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/cmake/ament_cmake_export_libraries-extras.cmake
+[1.382s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/cmake/ament_cmake_export_targets-extras.cmake
+[1.382s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/cmake/imu_filter_madgwickConfig.cmake
+[1.382s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/cmake/imu_filter_madgwickConfig-version.cmake
+[1.382s] -- Up-to-date symlink: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/package.xml
+[1.382s] -- Up-to-date: /home/lorin/ws_ros/install/imu_filter_madgwick/lib/libimu_filter_madgwick.so
+[1.382s] -- Up-to-date: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/cmake/export_imu_filter_madgwickExport.cmake
+[1.382s] -- Up-to-date: /home/lorin/ws_ros/install/imu_filter_madgwick/share/imu_filter_madgwick/cmake/export_imu_filter_madgwickExport-noconfig.cmake
+[1.384s] Invoked command in '/home/lorin/ws_ros/build/imu_filter_madgwick' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --install /home/lorin/ws_ros/build/imu_filter_madgwick

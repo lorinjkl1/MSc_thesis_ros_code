@@ -1,0 +1,24 @@
+[0.027s] Invoking command in '/home/lorin/ws_ros/build/realsense2_camera_msgs': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/home/lorin/ws_ros/install/pose_estimator_python:/home/lorin/ws_ros/install/gaussian_splatting_slam:/opt/ros/jazzy DEBUGINFOD_URLS=https://debuginfod.ubuntu.com /usr/bin/cmake --build /home/lorin/ws_ros/build/realsense2_camera_msgs -- -j24 -l24
+[0.266s] [  1%] Built target realsense2_camera_msgs__rosidl_generator_type_description
+[0.266s] [  1%] Built target ament_cmake_python_symlink_realsense2_camera_msgs
+[0.266s] [  1%] Built target realsense2_camera_msgs__cpp
+[0.266s] [ 26%] Built target realsense2_camera_msgs__rosidl_generator_c
+[0.266s] [ 45%] Built target realsense2_camera_msgs__rosidl_typesupport_c
+[0.266s] [ 45%] Built target realsense2_camera_msgs__rosidl_typesupport_introspection_c
+[0.266s] [ 54%] Built target realsense2_camera_msgs__rosidl_typesupport_cpp
+[0.266s] [ 70%] Built target realsense2_camera_msgs__rosidl_typesupport_introspection_cpp
+[0.267s] [ 76%] Built target realsense2_camera_msgs__rosidl_typesupport_fastrtps_cpp
+[0.267s] [ 84%] Built target realsense2_camera_msgs__rosidl_typesupport_fastrtps_c
+[0.267s] [ 84%] Built target realsense2_camera_msgs
+[0.267s] [ 85%] Built target realsense2_camera_msgs__py
+[0.267s] [ 94%] Built target realsense2_camera_msgs__rosidl_generator_py
+[0.267s] [ 98%] Built target realsense2_camera_msgs_s__rosidl_typesupport_fastrtps_c
+[0.267s] [ 98%] Built target realsense2_camera_msgs_s__rosidl_typesupport_introspection_c
+[0.267s] [100%] Built target realsense2_camera_msgs_s__rosidl_typesupport_c
+[0.267s] running egg_info
+[0.277s] writing realsense2_camera_msgs.egg-info/PKG-INFO
+[0.277s] writing dependency_links to realsense2_camera_msgs.egg-info/dependency_links.txt
+[0.277s] writing top-level names to realsense2_camera_msgs.egg-info/top_level.txt
+[0.321s] reading manifest file 'realsense2_camera_msgs.egg-info/SOURCES.txt'
+[0.321s] writing manifest file 'realsense2_camera_msgs.egg-info/SOURCES.txt'
+[0.352s] [100%] Built target ament_cmake_python_build_realsense2_camera_msgs_egg

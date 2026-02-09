@@ -1,0 +1,4 @@
+source;share/gaus_splat_slam_cpp/local_setup.bash
+source;share/gaus_splat_slam_cpp/local_setup.dsv
+source;share/gaus_splat_slam_cpp/local_setup.sh
+source;share/gaus_splat_slam_cpp/local_setup.zsh

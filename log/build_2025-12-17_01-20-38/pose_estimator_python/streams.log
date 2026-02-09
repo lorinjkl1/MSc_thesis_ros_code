@@ -1,0 +1,24 @@
+[0.867s] Invoking command in '/home/lorin/ws_ros/build/pose_estimator_python': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lorin/ws_ros/build/pose_estimator_python/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lorin/ws_ros/install/pose_estimator_python/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lorin/ws_ros/build/pose_estimator_python/build --no-deps symlink_data
+[1.125s] running develop
+[1.282s] running egg_info
+[1.282s] creating pose_estimator_python.egg-info
+[1.297s] writing pose_estimator_python.egg-info/PKG-INFO
+[1.297s] writing dependency_links to pose_estimator_python.egg-info/dependency_links.txt
+[1.297s] writing entry points to pose_estimator_python.egg-info/entry_points.txt
+[1.298s] writing requirements to pose_estimator_python.egg-info/requires.txt
+[1.298s] writing top-level names to pose_estimator_python.egg-info/top_level.txt
+[1.298s] writing manifest file 'pose_estimator_python.egg-info/SOURCES.txt'
+[1.335s] reading manifest file 'pose_estimator_python.egg-info/SOURCES.txt'
+[1.336s] writing manifest file 'pose_estimator_python.egg-info/SOURCES.txt'
+[1.353s] running build_ext
+[1.353s] Creating /home/lorin/ws_ros/install/pose_estimator_python/lib/python3.12/site-packages/pose-estimator-python.egg-link (link to .)
+[1.353s] Installing pose_estimator script to /home/lorin/ws_ros/install/pose_estimator_python/lib/pose_estimator_python
+[1.354s] 
+[1.354s] Installed /home/lorin/ws_ros/build/pose_estimator_python
+[1.354s] running symlink_data
+[1.354s] creating /home/lorin/ws_ros/install/pose_estimator_python/share/ament_index
+[1.354s] creating /home/lorin/ws_ros/install/pose_estimator_python/share/ament_index/resource_index
+[1.354s] creating /home/lorin/ws_ros/install/pose_estimator_python/share/ament_index/resource_index/packages
+[1.354s] symbolically linking /home/lorin/ws_ros/build/pose_estimator_python/resource/pose_estimator_python -> /home/lorin/ws_ros/install/pose_estimator_python/share/ament_index/resource_index/packages
+[1.354s] symbolically linking /home/lorin/ws_ros/build/pose_estimator_python/package.xml -> /home/lorin/ws_ros/install/pose_estimator_python/share/pose_estimator_python
+[1.421s] Invoked command in '/home/lorin/ws_ros/build/pose_estimator_python' returned '0': DEBUGINFOD_URLS=https://debuginfod.ubuntu.com PYTHONPATH=/home/lorin/ws_ros/build/pose_estimator_python/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/lorin/ws_ros/install/pose_estimator_python/lib/python3.12/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/lorin/ws_ros/build/pose_estimator_python/build --no-deps symlink_data

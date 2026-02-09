@@ -1,0 +1,8 @@
+Metadata-Version: 2.1
+Name: pose-estimator-python
+Version: 0.0.0
+Summary: TODO: Package description
+Maintainer: lorin
+Maintainer-email: jlk1@bfh.ch
+License: TODO: License declaration
+Provides-Extra: test

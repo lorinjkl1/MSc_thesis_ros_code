@@ -1,0 +1,13 @@
+file(REMOVE_RECURSE
+  "CMakeFiles/gaussian_splatting_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/gaussian_splatting_interface/msg/detail/synched_data__type_support_c.cpp.o"
+  "CMakeFiles/gaussian_splatting_interface__rosidl_typesupport_fastrtps_c.dir/rosidl_typesupport_fastrtps_c/gaussian_splatting_interface/msg/detail/synched_data__type_support_c.cpp.o.d"
+  "libgaussian_splatting_interface__rosidl_typesupport_fastrtps_c.pdb"
+  "libgaussian_splatting_interface__rosidl_typesupport_fastrtps_c.so"
+  "rosidl_typesupport_fastrtps_c/gaussian_splatting_interface/msg/detail/synched_data__rosidl_typesupport_fastrtps_c.h"
+  "rosidl_typesupport_fastrtps_c/gaussian_splatting_interface/msg/detail/synched_data__type_support_c.cpp"
+)
+
+# Per-language clean rules from dependency scanning.
+foreach(lang CXX)
+  include(CMakeFiles/gaussian_splatting_interface__rosidl_typesupport_fastrtps_c.dir/cmake_clean_${lang}.cmake OPTIONAL)
+endforeach()

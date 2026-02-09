@@ -1,0 +1,1 @@
+/home/lorin/ws_ros/build/imu_filter_madgwick/ament_cmake_environment_hooks/local_setup.sh

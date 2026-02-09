@@ -1,0 +1,1 @@
+/home/lorin/ws_ros/build/gaussian_splatting_interface/rosidl_cmake/rosidl_cmake-extras.cmake

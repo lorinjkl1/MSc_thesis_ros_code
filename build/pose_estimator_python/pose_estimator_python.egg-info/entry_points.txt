@@ -1,0 +1,2 @@
+[console_scripts]
+pose_estimator = pose_estimator_python.pose_estimator_node:main

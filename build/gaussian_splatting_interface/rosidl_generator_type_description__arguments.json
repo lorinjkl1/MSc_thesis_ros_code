@@ -1,0 +1,12 @@
+{
+  "package_name": "gaussian_splatting_interface",
+  "output_dir": "/home/lorin/ws_ros/build/gaussian_splatting_interface/rosidl_generator_type_description/gaussian_splatting_interface",
+  "idl_tuples": [
+    "/home/lorin/ws_ros/build/gaussian_splatting_interface/rosidl_adapter/gaussian_splatting_interface:msg/SynchedData.idl"
+  ],
+  "include_paths": [
+    "std_msgs:/opt/ros/jazzy/share/std_msgs",
+    "builtin_interfaces:/opt/ros/jazzy/share/builtin_interfaces",
+    "geometry_msgs:/opt/ros/jazzy/share/geometry_msgs"
+  ]
+}
